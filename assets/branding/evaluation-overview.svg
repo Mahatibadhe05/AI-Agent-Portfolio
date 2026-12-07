@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 370" width="1200" height="370" role="img" aria-labelledby="ev-title ev-desc">
+  <title id="ev-title">Project-Wise Verified Evaluation Evidence</title>
+  <desc id="ev-desc">Four separate evaluation panels presenting verified metrics and test counts for Querya, Verdicta, Verifica, and Opervia without conflating distinct evaluation methodologies.</desc>
+  <rect x="1" y="1" width="1198" height="368" rx="18" fill="#F3EDFC" stroke="#D9C9E6" stroke-width="1.8"/>
+
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <text x="32" y="38" font-size="11.5" font-weight="700" letter-spacing="1.4" fill="#7953B0">VERIFIED EVALUATION SNAPSHOT (SEPARATE METHODOLOGY PER SYSTEM)</text>
+    <text x="32" y="64" font-size="21" font-weight="800" fill="#39234F">Measured Benchmarks, Live Checks &amp; Automated Tests</text>
+
+    <!-- Panel 1: Querya -->
+    <rect x="28" y="84" width="270" height="242" rx="14" fill="#FFFFFF" stroke="#7953B0" stroke-width="1.4"/>
+    <rect x="28" y="84" width="270" height="7" rx="3.5" fill="#7953B0"/>
+    <text x="46" y="114" font-size="11" font-weight="700" fill="#7953B0">01 · QUERYA (RAG QA)</text>
+    <text x="46" y="150" font-size="30" font-weight="800" fill="#39234F">29 / 30</text>
+    <text x="155" y="150" font-size="14" font-weight="700" fill="#7953B0">(96.7%)</text>
+    <text x="46" y="170" font-size="12" fill="#79658D">Historical 30-case benchmark</text>
+    <line x1="46" y1="186" x2="280" y2="186" stroke="#EDE5F7" stroke-width="1.2"/>
+    <text x="46" y="208" font-size="12" font-weight="600" fill="#39234F">• TC-006 failed strict keyword check</text>
+    <text x="46" y="229" font-size="12" fill="#5E4973">• Runs #1–#3 live diagnostic suite</text>
+    <text x="46" y="250" font-size="12" fill="#5E4973">• 36/36 offline unit tests (local)</text>
+    <text x="46" y="271" font-size="12" fill="#5E4973">• 30/30 portable on fresh clone</text>
+    <rect x="46" y="288" width="234" height="24" rx="6" fill="#EEE5FC"/>
+    <text x="163" y="304" text-anchor="middle" font-size="11" font-weight="700" fill="#4C2D7A">0 hallucinated claims in 30 cases</text>
+
+    <!-- Panel 2: Verdicta -->
+    <rect x="318" y="84" width="270" height="242" rx="14" fill="#FFFFFF" stroke="#A16AA8" stroke-width="1.4"/>
+    <rect x="318" y="84" width="270" height="7" rx="3.5" fill="#A16AA8"/>
+    <text x="336" y="114" font-size="11" font-weight="700" fill="#834E8A">02 · VERDICTA (REVIEWS)</text>
+    <text x="336" y="150" font-size="30" font-weight="800" fill="#39234F">22 / 25</text>
+    <text x="445" y="150" font-size="14" font-weight="700" fill="#834E8A">(88.0%)</text>
+    <text x="336" y="170" font-size="12" fill="#79658D">Blind retrospective sentiment</text>
+    <line x1="336" y1="186" x2="570" y2="186" stroke="#EDE5F7" stroke-width="1.2"/>
+    <text x="336" y="208" font-size="12" font-weight="600" fill="#39234F">• 84.5% Macro F1 (9 discrepancies)</text>
+    <text x="336" y="229" font-size="12" fill="#5E4973">• 24 synthetic rules (87.5% sent.)</text>
+    <text x="336" y="250" font-size="12" fill="#5E4973">• 25/25 guardrail &amp; 100/100 checks</text>
+    <text x="336" y="271" font-size="12" fill="#5E4973">• 22/22 automated unit tests</text>
+    <rect x="336" y="288" width="234" height="24" rx="6" fill="#F3E6F6"/>
+    <text x="453" y="304" text-anchor="middle" font-size="11" font-weight="700" fill="#6D3B74">90/100 Live AI + 10 Local Fallback</text>
+
+    <!-- Panel 3: Verifica -->
+    <rect x="608" y="84" width="270" height="242" rx="14" fill="#FFFFFF" stroke="#75608F" stroke-width="1.4"/>
+    <rect x="608" y="84" width="270" height="7" rx="3.5" fill="#75608F"/>
+    <text x="626" y="114" font-size="11" font-weight="700" fill="#5D4975">03 · VERIFICA (RESEARCH)</text>
+    <text x="626" y="150" font-size="30" font-weight="800" fill="#39234F">16 → 25</text>
+    <text x="748" y="150" font-size="14" font-weight="700" fill="#5D4975">/ 25 E2E</text>
+    <text x="626" y="170" font-size="12" fill="#79658D">Real-doc baseline → tuned suite</text>
+    <line x1="626" y1="186" x2="860" y2="186" stroke="#EDE5F7" stroke-width="1.2"/>
+    <text x="626" y="208" font-size="12" font-weight="600" fill="#39234F">• 16/17 Hit@3 retrieval (RET-17 fail)</text>
+    <text x="626" y="229" font-size="12" fill="#5E4973">• 25/25 synthetic fixtures (0% leak)</text>
+    <text x="626" y="250" font-size="12" fill="#5E4973">• Live Gemini: 3/5 rule-supported</text>
+    <text x="626" y="271" font-size="12" fill="#5E4973">• 32/32 unit &amp; integration tests</text>
+    <rect x="626" y="288" width="234" height="24" rx="6" fill="#EAE3F4"/>
+    <text x="743" y="304" text-anchor="middle" font-size="11" font-weight="700" fill="#4B3A61">INR 0 cost · 74/74 page ref valid</text>
+
+    <!-- Panel 4: Opervia -->
+    <rect x="898" y="84" width="274" height="242" rx="14" fill="#FFFFFF" stroke="#9556A0" stroke-width="1.4"/>
+    <rect x="898" y="84" width="274" height="7" rx="3.5" fill="#9556A0"/>
+    <text x="916" y="114" font-size="11" font-weight="700" fill="#7B3E86">04 · OPERVIA (HOTEL OPS)</text>
+    <text x="916" y="150" font-size="30" font-weight="800" fill="#39234F">1.000</text>
+    <text x="1008" y="150" font-size="14" font-weight="700" fill="#7B3E86">Rule F1</text>
+    <text x="916" y="170" font-size="12" fill="#79658D">100 baseline + 32 edge-case rows</text>
+    <line x1="916" y1="186" x2="1154" y2="186" stroke="#EDE5F7" stroke-width="1.2"/>
+    <text x="916" y="208" font-size="12" font-weight="600" fill="#39234F">• 6/6 pipeline &amp; approval checks</text>
+    <text x="916" y="229" font-size="12" fill="#5E4973">• 49/49 pytest (Gemini mocked)</text>
+    <text x="916" y="250" font-size="12" fill="#5E4973">• Live 404 fallback (gemini-2.5-flash)</text>
+    <text x="916" y="271" font-size="12" fill="#5E4973">• Live 200 OK (gemini-3.8-flash)</text>
+    <rect x="916" y="288" width="238" height="24" rx="6" fill="#F0DFF3"/>
+    <text x="1035" y="304" text-anchor="middle" font-size="11" font-weight="700" fill="#632F6D">SHA-256 export gating verified</text>
+
+    <text x="32" y="350" font-size="11.5" fill="#79658D">Each panel reflects its own dataset, metric definition, and test scope. Metrics across systems are intentionally not combined into one score.</text>
+  </g>
+</svg>

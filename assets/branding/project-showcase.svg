@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-labelledby="sc-title sc-desc">
+  <title id="sc-title">Four-Project Showcase Grid</title>
+  <desc id="sc-desc">Two-by-two overview of Querya, Verdicta, Verifica, and Opervia with project numbers, categories, accents, and core mechanisms.</desc>
+  <rect x="1" y="1" width="1198" height="398" rx="20" fill="#FCFAFF" stroke="#D9C9E6" stroke-width="1.8"/>
+
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <!-- Top Left: 01 Querya -->
+    <rect x="28" y="26" width="558" height="164" rx="16" fill="#FFFFFF" stroke="#D9C9E6" stroke-width="1.4"/>
+    <rect x="28" y="26" width="10" height="164" rx="5" fill="#7953B0"/>
+    <rect x="58" y="46" width="52" height="52" rx="12" fill="#EEE5FC" stroke="#B69AD9" stroke-width="1"/>
+    <!-- Icon: Search/Document Node -->
+    <circle cx="81" cy="69" r="10" fill="none" stroke="#4C2D7A" stroke-width="2.2"/>
+    <line x1="88" y1="76" x2="96" y2="84" stroke="#4C2D7A" stroke-width="2.4" stroke-linecap="round"/>
+    <text x="128" y="64" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#7953B0">PROJECT 01 · CAMPUS FAQ AGENT</text>
+    <text x="128" y="90" font-size="24" font-weight="800" fill="#39234F">Querya</text>
+    <text x="58" y="126" font-size="13.5" fill="#5E4973">Citation-first RAG assistant for KJSIEIT handbooks with hybrid</text>
+    <text x="58" y="146" font-size="13.5" fill="#5E4973">retrieval, verbatim validation, and fail-closed safe refusal.</text>
+    <text x="58" y="172" font-size="12" font-weight="600" fill="#79658D">React 19 · Express · PDF.js · gemini-3.5-flash-lite · 8 PDFs (123 chunks)</text>
+
+    <!-- Top Right: 02 Verdicta -->
+    <rect x="614" y="26" width="558" height="164" rx="16" fill="#FFFFFF" stroke="#D9C9E6" stroke-width="1.4"/>
+    <rect x="614" y="26" width="10" height="164" rx="5" fill="#A16AA8"/>
+    <rect x="644" y="46" width="52" height="52" rx="12" fill="#F3E6F6" stroke="#C89FD0" stroke-width="1"/>
+    <!-- Icon: Bar/Review Check -->
+    <rect x="657" y="71" width="6" height="14" rx="2" fill="#6D3B74"/>
+    <rect x="667" y="63" width="6" height="22" rx="2" fill="#6D3B74"/>
+    <rect x="677" y="57" width="6" height="28" rx="2" fill="#A16AA8"/>
+    <text x="714" y="64" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#834E8A">PROJECT 02 · REVIEW SUMMARISER</text>
+    <text x="714" y="90" font-size="24" font-weight="800" fill="#39234F">Verdicta</text>
+    <text x="644" y="126" font-size="13.5" fill="#5E4973">Hospitality review intelligence with PII redaction, batched Gemini</text>
+    <text x="644" y="146" font-size="13.5" fill="#5E4973">analysis, response guardrails, and mandatory human approval.</text>
+    <text x="644" y="172" font-size="12" font-weight="600" fill="#79658D">React 19 · Express · Recharts · gemini-4-hydrogen · 100 Zomato reviews</text>
+
+    <!-- Bottom Left: 03 Verifica -->
+    <rect x="28" y="210" width="558" height="164" rx="16" fill="#FFFFFF" stroke="#D9C9E6" stroke-width="1.4"/>
+    <rect x="28" y="210" width="10" height="164" rx="5" fill="#75608F"/>
+    <rect x="58" y="230" width="52" height="52" rx="12" fill="#EAE3F4" stroke="#B69AD9" stroke-width="1"/>
+    <!-- Icon: Shield/Check Document -->
+    <path d="M 84 242 L 96 247 V 257 C 96 264 90 270 84 273 C 78 270 72 264 72 257 V 247 Z" fill="none" stroke="#4B3A61" stroke-width="2.2"/>
+    <path d="M 79 257 L 83 261 L 90 253" fill="none" stroke="#4B3A61" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="128" y="248" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#5D4975">PROJECT 03 · RESEARCH BRIEF GENERATOR</text>
+    <text x="128" y="274" font-size="24" font-weight="800" fill="#39234F">Verifica</text>
+    <text x="58" y="310" font-size="13.5" fill="#5E4973">Evidence-first EV market research agent using SQLite FTS5, unit-exact</text>
+    <text x="58" y="330" font-size="13.5" fill="#5E4973">claim auditing, bounded Gemini mode, and 1-page A4 PDF export.</text>
+    <text x="58" y="356" font-size="12" font-weight="600" fill="#79658D">Node SQLite FTS5 · pdfkit · gemini-3.5-flash-lite · 5 PDFs (1,537 chunks)</text>
+
+    <!-- Bottom Right: 04 Opervia -->
+    <rect x="614" y="210" width="558" height="164" rx="16" fill="#FFFFFF" stroke="#D9C9E6" stroke-width="1.4"/>
+    <rect x="614" y="210" width="10" height="164" rx="5" fill="#9556A0"/>
+    <rect x="644" y="230" width="52" height="52" rx="12" fill="#F0DFF3" stroke="#C598CD" stroke-width="1"/>
+    <!-- Icon: Workflow Nodes -->
+    <rect x="656" y="244" width="10" height="10" rx="2" fill="#632F6D"/>
+    <rect x="674" y="244" width="10" height="10" rx="2" fill="#9556A0"/>
+    <rect x="665" y="261" width="10" height="10" rx="2" fill="#632F6D"/>
+    <line x1="666" y1="249" x2="674" y2="249" stroke="#632F6D" stroke-width="1.8"/>
+    <line x1="670" y1="254" x2="670" y2="261" stroke="#632F6D" stroke-width="1.8"/>
+    <text x="714" y="248" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#7B3E86">PROJECT 04 · HOTEL OPS EXCEPTION AGENT</text>
+    <text x="714" y="274" font-size="24" font-weight="800" fill="#39234F">Opervia</text>
+    <text x="644" y="310" font-size="13.5" fill="#5E4973">Tool-using spreadsheet auditor detecting hotel exceptions deterministically,</text>
+    <text x="644" y="330" font-size="13.5" fill="#5E4973">with strict NotePlan ranking and SHA-256 content-bound approval.</text>
+    <text x="644" y="356" font-size="12" font-weight="600" fill="#79658D">Python · Pydantic · React · gemini-3.8-flash · 100 + 32 test rows</text>
+  </g>
+</svg>

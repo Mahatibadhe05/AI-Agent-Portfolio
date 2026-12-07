@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220" role="img" aria-labelledby="vf-title vf-desc">
+  <title id="vf-title">Project 03 — Verifica: Research Brief Generator</title>
+  <desc id="vf-desc">Muted mauve purple project banner for Verifica, an evidence-first AI research and deterministic fact-checking agent.</desc>
+  <defs>
+    <linearGradient id="vf-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FCFAFF"/>
+      <stop offset="100%" stop-color="#EAE3F4"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1198" height="218" rx="18" fill="url(#vf-bg)" stroke="#75608F" stroke-width="1.8"/>
+  <rect x="1" y="1" width="14" height="218" rx="7" fill="#75608F"/>
+
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <rect x="44" y="34" width="276" height="26" rx="13" fill="#FFFFFF" stroke="#B69AD9" stroke-width="1"/>
+    <text x="182" y="51" text-anchor="middle" font-size="11" font-weight="700" letter-spacing="1.4" fill="#4B3A61">PROJECT 03 · RESEARCH BRIEF GENERATOR</text>
+
+    <text x="44" y="106" font-size="40" font-weight="800" fill="#39234F">Verifica</text>
+    <text x="210" y="104" font-size="18" font-weight="600" fill="#5D4975">— Research smarter. Verify every claim.</text>
+
+    <text x="44" y="142" font-size="15" fill="#5E4973">Evidence-first market research agent generating audited, single-page A4 briefs at INR 0 cost</text>
+    <text x="44" y="166" font-size="13" font-weight="600" fill="#79658D">SQLite FTS5 + BM25 · Unit-Exact Claim Verifier · Horizon Tags · Clickable PDF Export</text>
+
+    <!-- Right Vector Illustration: Verified Brief & Fact-Check Shield -->
+    <g transform="translate(880, 26)">
+      <rect x="10" y="12" width="118" height="148" rx="10" fill="#FFFFFF" stroke="#75608F" stroke-width="1.6"/>
+      <rect x="26" y="28" width="86" height="10" rx="3" fill="#4B3A61"/>
+      <line x1="26" y1="52" x2="112" y2="52" stroke="#D9C9E6" stroke-width="3.5" stroke-linecap="round"/>
+      <line x1="26" y1="68" x2="100" y2="68" stroke="#D9C9E6" stroke-width="3.5" stroke-linecap="round"/>
+      <line x1="26" y1="84" x2="112" y2="84" stroke="#75608F" stroke-width="3.5" stroke-linecap="round"/>
+      <line x1="26" y1="100" x2="92" y2="100" stroke="#D9C9E6" stroke-width="3.5" stroke-linecap="round"/>
+      <rect x="26" y="118" width="60" height="22" rx="6" fill="#EAE3F4" stroke="#75608F" stroke-width="1"/>
+      <text x="56" y="133" text-anchor="middle" font-size="10.5" font-weight="700" fill="#4B3A61">A4 · 1 Page</text>
+
+      <path d="M 206 34 L 246 50 V 82 C 246 108 228 126 206 136 C 184 126 166 108 166 82 V 50 Z" fill="#FFFFFF" stroke="#75608F" stroke-width="2"/>
+      <path d="M 191 84 L 202 96 L 224 70" fill="none" stroke="#4B3A61" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="206" y="156" text-anchor="middle" font-size="11" font-weight="700" fill="#4B3A61">1,537 FTS5 Chunks</text>
+    </g>
+  </g>
+</svg>

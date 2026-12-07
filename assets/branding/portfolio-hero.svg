@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">AI Agents in Action — AI Engineering Internship Portfolio</title>
+  <desc id="hero-desc">Light lavender editorial hero banner showcasing four practical AI engineering systems: Querya, Verdicta, Verifica, and Opervia.</desc>
+  <defs>
+    <linearGradient id="hero-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FCFAFF"/>
+      <stop offset="55%" stop-color="#F6F0FD"/>
+      <stop offset="100%" stop-color="#EDE5F7"/>
+    </linearGradient>
+    <linearGradient id="accent-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7953B0"/>
+      <stop offset="50%" stop-color="#A16AA8"/>
+      <stop offset="100%" stop-color="#9556A0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Canvas -->
+  <rect x="1" y="1" width="1198" height="418" rx="22" fill="url(#hero-bg)" stroke="#D9C9E6" stroke-width="2"/>
+
+  <!-- Subtle Geometric Background Accents -->
+  <circle cx="1095" cy="70" r="145" fill="#E4D6FA" opacity="0.32"/>
+  <circle cx="910" cy="365" r="110" fill="#E4D6FA" opacity="0.24"/>
+  <path d="M 660 60 L 1140 60" stroke="#D9C9E6" stroke-width="1" stroke-dasharray="4 6"/>
+  <path d="M 660 360 L 1140 360" stroke="#D9C9E6" stroke-width="1" stroke-dasharray="4 6"/>
+
+  <!-- Left Column: Editorial Typography -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <!-- Eyebrow Pill -->
+    <rect x="56" y="54" width="372" height="30" rx="15" fill="#EEE5FC" stroke="#B69AD9" stroke-width="1"/>
+    <circle cx="76" cy="69" r="4" fill="#7953B0"/>
+    <text x="90" y="74" font-size="11.5" font-weight="700" letter-spacing="1.6" fill="#4C2D7A">AI ENGINEERING · INTERNSHIP PORTFOLIO</text>
+
+    <!-- Primary Title -->
+    <text x="56" y="156" font-size="52" font-weight="800" letter-spacing="-0.8" fill="#39234F">AI Agents in Action</text>
+
+    <!-- Accent Rule -->
+    <rect x="56" y="176" width="140" height="4" rx="2" fill="url(#accent-line)"/>
+
+    <!-- Subtitle -->
+    <text x="56" y="216" font-size="19" font-weight="500" fill="#5E4973">Four intelligent systems. Real-world problems.</text>
+    <text x="56" y="244" font-size="19" font-weight="500" fill="#5E4973">Measurable, evidence-driven outcomes.</text>
+
+    <!-- Context Line -->
+    <text x="56" y="286" font-size="14" font-weight="500" fill="#79658D">BHASA AI-Agent Internship · KJSIEIT / KJSIT · Mahati Badhe (@Mahatibadhe05)</text>
+
+    <!-- Verified Capability Chips -->
+    <g transform="translate(56, 316)">
+      <rect x="0" y="0" width="128" height="34" rx="10" fill="#FFFFFF" stroke="#D9C9E6" stroke-width="1.2"/>
+      <text x="64" y="21.5" text-anchor="middle" font-size="12.5" font-weight="600" fill="#39234F">Grounded RAG</text>
+
+      <rect x="140" y="0" width="152" height="34" rx="10" fill="#FFFFFF" stroke="#D9C9E6" stroke-width="1.2"/>
+      <text x="216" y="21.5" text-anchor="middle" font-size="12.5" font-weight="600" fill="#39234F">Deterministic Checks</text>
+
+      <rect x="304" y="0" width="154" height="34" rx="10" fill="#FFFFFF" stroke="#D9C9E6" stroke-width="1.2"/>
+      <text x="381" y="21.5" text-anchor="middle" font-size="12.5" font-weight="600" fill="#39234F">Human-in-the-Loop</text>
+    </g>
+  </g>
+
+  <!-- Right Column: Architectural 4-System Constellation -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <!-- Connection Lines to Central Hub -->
+    <line x1="785" y1="138" x2="900" y2="210" stroke="#B69AD9" stroke-width="1.8"/>
+    <line x1="1015" y1="138" x2="900" y2="210" stroke="#B69AD9" stroke-width="1.8"/>
+    <line x1="785" y1="282" x2="900" y2="210" stroke="#B69AD9" stroke-width="1.8"/>
+    <line x1="1015" y1="282" x2="900" y2="210" stroke="#B69AD9" stroke-width="1.8"/>
+
+    <!-- Card 01: Querya -->
+    <rect x="668" y="82" width="210" height="104" rx="14" fill="#FFFFFF" stroke="#7953B0" stroke-width="1.6"/>
+    <rect x="668" y="82" width="210" height="8" rx="4" fill="#7953B0"/>
+    <rect x="684" y="102" width="42" height="22" rx="6" fill="#EEE5FC"/>
+    <text x="705" y="117" text-anchor="middle" font-size="11" font-weight="700" fill="#4C2D7A">01</text>
+    <text x="736" y="118" font-size="17" font-weight="700" fill="#39234F">Querya</text>
+    <text x="684" y="143" font-size="12.5" font-weight="600" fill="#7953B0">Campus FAQ Agent</text>
+    <text x="684" y="164" font-size="11.5" fill="#79658D">Hybrid RAG · Fail-closed citations</text>
+
+    <!-- Card 02: Verdicta -->
+    <rect x="922" y="82" width="210" height="104" rx="14" fill="#FFFFFF" stroke="#A16AA8" stroke-width="1.6"/>
+    <rect x="922" y="82" width="210" height="8" rx="4" fill="#A16AA8"/>
+    <rect x="938" y="102" width="42" height="22" rx="6" fill="#F3E6F6"/>
+    <text x="959" y="117" text-anchor="middle" font-size="11" font-weight="700" fill="#6D3B74">02</text>
+    <text x="990" y="118" font-size="17" font-weight="700" fill="#39234F">Verdicta</text>
+    <text x="938" y="143" font-size="12.5" font-weight="600" fill="#834E8A">Review Summariser</text>
+    <text x="938" y="164" font-size="11.5" fill="#79658D">PII scrubbing · Approval queue</text>
+
+    <!-- Card 03: Verifica -->
+    <rect x="668" y="234" width="210" height="104" rx="14" fill="#FFFFFF" stroke="#75608F" stroke-width="1.6"/>
+    <rect x="668" y="234" width="210" height="8" rx="4" fill="#75608F"/>
+    <rect x="684" y="254" width="42" height="22" rx="6" fill="#EAE3F4"/>
+    <text x="705" y="269" text-anchor="middle" font-size="11" font-weight="700" fill="#4B3A61">03</text>
+    <text x="736" y="270" font-size="17" font-weight="700" fill="#39234F">Verifica</text>
+    <text x="684" y="295" font-size="12.5" font-weight="600" fill="#5D4975">Research Brief Agent</text>
+    <text x="684" y="316" font-size="11.5" fill="#79658D">FTS5 KB · Claim audit · A4 PDF</text>
+
+    <!-- Card 04: Opervia -->
+    <rect x="922" y="234" width="210" height="104" rx="14" fill="#FFFFFF" stroke="#9556A0" stroke-width="1.6"/>
+    <rect x="922" y="234" width="210" height="8" rx="4" fill="#9556A0"/>
+    <rect x="938" y="254" width="42" height="22" rx="6" fill="#F0DFF3"/>
+    <text x="959" y="269" text-anchor="middle" font-size="11" font-weight="700" fill="#632F6D">04</text>
+    <text x="990" y="270" font-size="17" font-weight="700" fill="#39234F">Opervia</text>
+    <text x="938" y="295" font-size="12.5" font-weight="600" fill="#7B3E86">Ops Exception Agent</text>
+    <text x="938" y="316" font-size="11.5" fill="#79658D">Rule engine · SHA-256 export gate</text>
+
+    <!-- Central Core Badge -->
+    <circle cx="900" cy="210" r="32" fill="#39234F" stroke="#E4D6FA" stroke-width="4"/>
+    <text x="900" y="206" text-anchor="middle" font-size="10" font-weight="700" letter-spacing="0.8" fill="#E4D6FA">VERIFIED</text>
+    <text x="900" y="220" text-anchor="middle" font-size="10" font-weight="700" letter-spacing="0.8" fill="#FFFFFF">AI CORE</text>
+  </g>
+</svg>

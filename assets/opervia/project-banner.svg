@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220" role="img" aria-labelledby="op-title op-desc">
+  <title id="op-title">Project 04 — Opervia: Hotel Operations Exception &amp; Briefing Agent</title>
+  <desc id="op-desc">Violet plum project banner for Opervia, a deterministic spreadsheet exception auditor and SHA-256 gated management briefing agent.</desc>
+  <defs>
+    <linearGradient id="op-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FCFAFF"/>
+      <stop offset="100%" stop-color="#F0DFF3"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1198" height="218" rx="18" fill="url(#op-bg)" stroke="#9556A0" stroke-width="1.8"/>
+  <rect x="1" y="1" width="14" height="218" rx="7" fill="#9556A0"/>
+
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <rect x="44" y="34" width="324" height="26" rx="13" fill="#FFFFFF" stroke="#C598CD" stroke-width="1"/>
+    <text x="206" y="51" text-anchor="middle" font-size="11" font-weight="700" letter-spacing="1.4" fill="#632F6D">PROJECT 04 · HOTEL OPS EXCEPTION AGENT</text>
+
+    <text x="44" y="106" font-size="40" font-weight="800" fill="#39234F">Opervia</text>
+    <text x="210" y="104" font-size="18" font-weight="600" fill="#7B3E86">— Deterministic ops audit &amp; briefing.</text>
+
+    <text x="44" y="142" font-size="15" fill="#5E4973">Fixed-order Python workflow auditing hotel spreadsheets with bounded Gemini ranking</text>
+    <text x="44" y="166" font-size="13" font-weight="600" fill="#79658D">CSV/XLSX Rules · Strict NotePlan Schema · SHA-256 Content-Bound Approval</text>
+
+    <!-- Right Vector Illustration: Spreadsheet Rows & Workflow Nodes -->
+    <g transform="translate(880, 26)">
+      <rect x="0" y="18" width="144" height="128" rx="12" fill="#FFFFFF" stroke="#9556A0" stroke-width="1.6"/>
+      <rect x="14" y="34" width="116" height="18" rx="4" fill="#F0DFF3"/>
+      <text x="24" y="47" font-size="10.5" font-weight="700" fill="#632F6D">CSV / XLSX AUDIT</text>
+      <rect x="14" y="62" width="74" height="12" rx="4" fill="#D9C9E6"/>
+      <rect x="94" y="62" width="36" height="12" rx="4" fill="#9556A0"/>
+      <rect x="14" y="84" width="74" height="12" rx="4" fill="#D9C9E6"/>
+      <rect x="94" y="84" width="36" height="12" rx="4" fill="#B69AD9"/>
+      <rect x="14" y="106" width="74" height="12" rx="4" fill="#D9C9E6"/>
+      <rect x="94" y="106" width="36" height="12" rx="4" fill="#632F6D"/>
+
+      <line x1="144" y1="82" x2="174" y2="82" stroke="#9556A0" stroke-width="2"/>
+      <rect x="174" y="42" width="88" height="80" rx="14" fill="#FFFFFF" stroke="#9556A0" stroke-width="1.6"/>
+      <rect x="198" y="58" width="40" height="20" rx="6" fill="#F0DFF3"/>
+      <text x="218" y="72" text-anchor="middle" font-size="10.5" font-weight="700" fill="#632F6D">SHA256</text>
+      <text x="218" y="104" text-anchor="middle" font-size="11" font-weight="700" fill="#39234F">Export Gate</text>
+    </g>
+  </g>
+</svg>
