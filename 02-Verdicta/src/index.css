@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --verdicta-primary: #237A43;
+    --verdicta-forest: #184D38;
+    --verdicta-sage: #DDECE2;
+    --verdicta-bg: #F4F8F5;
+    --verdicta-card: #FFFFFF;
+    --verdicta-ink: #25332D;
+  }
+
+  html {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    color: #25332D;
+    background-color: #F4F8F5;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: #F4F8F5;
+    color: #25332D;
+  }
+}
+
+.font-mono-tabular {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Custom subtle scrollbars for tables & panels */
+.verdicta-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.verdicta-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.verdicta-scroll::-webkit-scrollbar-thumb {
+  background: #CFE0D5;
+  border-radius: 9999px;
+}
+
+.verdicta-scroll::-webkit-scrollbar-thumb:hover {
+  background: #9DBFA9;
+}

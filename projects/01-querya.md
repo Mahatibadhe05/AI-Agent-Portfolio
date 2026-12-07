@@ -4,7 +4,7 @@
 
 > **Ask. Discover. Know.** — A citation-first Retrieval-Augmented Generation (RAG) assistant grounding campus policy answers in institutional handbooks from **K. J. Somaiya Institute of Engineering and Information Technology (KJSIEIT / KJSIT)**, Sion, Mumbai.
 
-[← Back to Portfolio Overview](../README.md) · [Original GitHub Repository](https://github.com/Mahatibadhe05/Querya) · [Evaluation Summary](../evaluation/EVALUATION_SUMMARY.md#01-querya-campus-faq-agent) · [Demo Index](../DEMOS.md#01-querya-campus-faq-agent)
+[← Back to Portfolio Overview](../README.md) · [Browse Source Code](../01-Querya/) · [Original GitHub Repository](https://github.com/Mahatibadhe05/Querya) · [Evaluation Summary](../evaluation/EVALUATION_SUMMARY.md#01-querya-campus-faq-agent) · [Demo Index](../DEMOS.md#01-querya-campus-faq-agent)
 
 ---
 
@@ -213,6 +213,7 @@ Root-cause auditing revealed three distinct failure classes: (1) **grading rigid
 
 ## 21. Links & Evidence
 
+- **Portfolio Source Snapshot:** [`01-Querya/`](../01-Querya/) (`85` files from published commit `c21ca5df`, excluding `knowledge_base/*.pdf`, `data/`, `.env`, `demo/querya-demo.mp4`, and unused >1.3 MB AI Studio PNGs)
 - **Original GitHub Repository:** [Mahatibadhe05/Querya](https://github.com/Mahatibadhe05/Querya) *(Currently **private** on GitHub; GitHub `origin/main` at `c21ca5d` removed `demo/querya-demo.mp4` in favor of Google Drive; local workspace is one commit behind at `7f4a8ce`, and `knowledge_base/*.pdf` + `data/` are gitignored.)*
 - **Evaluation Evidence:** [Cross-Project Evaluation Summary](../evaluation/EVALUATION_SUMMARY.md#01-querya-campus-faq-agent) · [Original CSV](https://github.com/Mahatibadhe05/Querya/blob/main/evaluations/evaluation-results.csv) · [Human Review](https://github.com/Mahatibadhe05/Querya/blob/main/evaluations/human-review-analysis.md) · [Live Regressions](https://github.com/Mahatibadhe05/Querya/blob/main/evaluations/rag-regression-results.md)
 - **Demo Recording:** [Watch on Google Drive (`2m 35s`)](https://drive.google.com/file/d/1jtmEHwLrYaz_5vsG6aP9dfcE7GJ9f7L4/view?usp=sharing) · [Portfolio Demo Index](../DEMOS.md#01-querya-campus-faq-agent)

@@ -1,0 +1,746 @@
+{
+  "executedAt": "2026-12-05T07:46:41.799Z",
+  "note": "Offline lexical retrieval benchmark (BM25 + SQLite FTS5) over local PDFs. Measures passage retrieval performance only—not factual claim verification.",
+  "corpusStats": {
+    "documentsIndexed": 5,
+    "totalPages": 671,
+    "usablePages": 626,
+    "emptyOrUnreadablePages": 45,
+    "evidenceChunks": 1537,
+    "fts5Enabled": true
+  },
+  "metrics": {
+    "totalQuestions": 20,
+    "evidenceBackedQuestions": 17,
+    "noEvidenceQuestions": 3,
+    "hitAt1": "14/17 (82.4%)",
+    "hitAt3": "16/17 (94.1%)",
+    "hitAt5": "16/17 (94.1%)",
+    "pageReferenceCorrectness": "74/74 (100%)",
+    "noEvidenceHandling": "3/3 (100%)",
+    "avgLatencyMs": 26.7,
+    "p95LatencyMs": 75
+  },
+  "outcomes": [
+    {
+      "id": "RET-01",
+      "category": "EV sales and adoption",
+      "query": "India EV sales 50,000 in 2016 to 2.08 million in 2024 total EV stock 5.45 million",
+      "expectNoEvidence": false,
+      "expectedTargets": [
+        {
+          "docId": "KB-NITI-EV-200B-2025",
+          "pages": [
+            13,
+            18
+          ]
+        }
+      ],
+      "passed": true,
+      "hitRank": 1,
+      "latencyMs": 43,
+      "topMatches": [
+        {
+          "evidenceId": "EVD-NITI-EV-200B-P018-C01",
+          "docId": "KB-NITI-EV-200B-2025",
+          "documentTitle": "Electric Vehicles in India: Unlocking a $200 Billion Opportunity",
+          "pageNumber": 18,
+          "retrievalScore": 73.97
+        },
+        {
+          "evidenceId": "EVD-NITI-EV-200B-P013-C01",
+          "docId": "KB-NITI-EV-200B-2025",
+          "documentTitle": "Electric Vehicles in India: Unlocking a $200 Billion Opportunity",
+          "pageNumber": 13,
+          "retrievalScore": 59.98
+        },
+        {
+          "evidenceId": "EVD-NITI-EV-200B-P017-C03",
+          "docId": "KB-NITI-EV-200B-2025",
+          "documentTitle": "Electric Vehicles in India: Unlocking a $200 Billion Opportunity",
+          "pageNumber": 17,
+          "retrievalScore": 48.66
+        }
+      ]
+    },
+    {
+      "id": "RET-02",
+      "category": "EV sales and adoption",
+      "query": "Global electric car sales exceeded 17 million in 2024 reaching more than 20% sales share",
+      "expectNoEvidence": false,
+      "expectedTargets": [
+        {
+          "docId": "KB-IEA-GEVO-2025",
+          "pages": [
+            10
+          ]
+        }
+      ],
+      "passed": true,
+      "hitRank": 1,
+      "latencyMs": 75,
+      "topMatches": [
+        {
+          "evidenceId": "EVD-IEA-GEVO-202-P010-C01",
+          "docId": "KB-IEA-GEVO-2025",
+          "documentTitle": "Global EV Outlook 2025: Expanding sales in diverse markets",
+          "pageNumber": 10,
+          "retrievalScore": 59.21
+        },
+        {
+          "evidenceId": "EVD-IEA-GEVO-202-P015-C01",
+          "docId": "KB-IEA-GEVO-2025",
+          "documentTitle": "Global EV Outlook 2025: Expanding sales in diverse markets",
+          "pageNumber": 15,
+          "retrievalScore": 48.53
+        },
+        {
+          "evidenceId": "EVD-NITI-WRI-IEM-P030-C01",
+          "docId": "KB-NITI-WRI-IEMI-2025",
+          "documentTitle": "India Electric Mobility Index 2025: Tracking Electric Mobility Trends in Indian States",
+          "pageNumber": 30,
+          "retrievalScore": 46.51
+        }
+      ]
+    },
+    {
+      "id": "RET-03",
+      "category": "Market growth",
+      "query": "EV penetration in India reached 8.25% with more than 8.7 million EVs on roads 2025-26",
+      "expectNoEvidence": false,
+      "expectedTargets": [
+        {
+          "docId": "KB-NITI-WRI-IEMI-2025",
+          "pages": [
+            24,
+            30
+          ]
+        }
+      ],
+      "passed": true,
+      "hitRank": 1,
+      "latencyMs": 30,
+      "topMatches": [
+        {
+          "evidenceId": "EVD-NITI-WRI-IEM-P030-C01",
+          "docId": "KB-NITI-WRI-IEMI-2025",
+          "documentTitle": "India Electric Mobility Index 2025: Tracking Electric Mobility Trends in Indian States",
+          "pageNumber": 30,
+          "retrievalScore": 74.95
+        },
+        {
+          "evidenceId": "EVD-NITI-WRI-IEM-P024-C01",
+          "docId": "KB-NITI-WRI-IEMI-2025",
+          "documentTitle": "India Electric Mobility Index 2025: Tracking Electric Mobility Trends in Indian States",
+          "pageNumber": 24,
+          "retrievalScore": 60.13
+        },
+        {
+          "evidenceId": "EVD-NITI-WRI-IEM-P028-C01",
+          "docId": "KB-NITI-WRI-IEMI-2025",
+          "documentTitle": "India Electric Mobility Index 2025: Tracking Electric Mobility Trends in Indian States",
+          "pageNumber": 28,
+          "retrievalScore": 55.09
+        }
+      ]
+    },
+    {
+      "id": "RET-04",
+      "category": "Market growth",
+      "query": "automotive sector accounts for 7.1% of national gross domestic product employing 19 million people",
+      "expectNoEvidence": false,
+      "expectedTargets": [
+        {
+          "docId": "KB-NITI-WRI-IEMI-2025",
+          "pages": [
+            24,
+            28
+          ]
+        }
+      ],
+      "passed": true,
+      "hitRank": 1,
+      "latencyMs": 14,
+      "topMatches": [
+        {
+          "evidenceId": "EVD-NITI-WRI-IEM-P024-C01",
+          "docId": "KB-NITI-WRI-IEMI-2025",
+          "documentTitle": "India Electric Mobility Index 2025: Tracking Electric Mobility Trends in Indian States",
+          "pageNumber": 24,
+          "retrievalScore": 91.11
+        },
+        {
+          "evidenceId": "EVD-NITI-WRI-IEM-P028-C02",
+          "docId": "KB-NITI-WRI-IEMI-2025",
+          "documentTitle": "India Electric Mobility Index 2025: Tracking Electric Mobility Trends in Indian States",
+          "pageNumber": 28,
+          "retrievalScore": 74.17
+        },
+        {
+          "evidenceId": "EVD-NITI-IEMI-20-P024-C02",
+          "docId": "KB-NITI-IEMI-2024",
+          "documentTitle": "India Electric Mobility Index 2024: Tracking Electric Mobility Trends in Indian States",
+          "pageNumber": 24,
+          "retrievalScore": 69.24
+        }
+      ]
+    },
+    {
+      "id": "RET-05",
+      "category": "Electric two-wheelers",
+      "query": "electric two-wheelers dominated by electric scooters hardly electric motorcycle in India",
+      "expectNoEvidence": false,
+      "expectedTargets": [
+        {
+          "docId": "KB-NITI-EV-200B-2025",
+          "pages": [
+            26
+          ]
+        }
+      ],
+      "passed": true,
+      "hitRank": 1,
+      "latencyMs": 21,
+      "topMatches": [
+        {
+          "evidenceId": "EVD-NITI-EV-200B-P026-C05",
+          "docId": "KB-NITI-EV-200B-2025",
+          "documentTitle": "Electric Vehicles in India: Unlocking a $200 Billion Opportunity",
+          "pageNumber": 26,
+          "retrievalScore": 69.76
+        },
+        {
+          "evidenceId": "EVD-IEA-GEVO-202-P057-C03",
+          "docId": "KB-IEA-GEVO-2025",
+          "documentTitle": "Global EV Outlook 2025: Expanding sales in diverse markets",
+          "pageNumber": 57,
+          "retrievalScore": 60.87
+        },
+        {
+          "evidenceId": "EVD-CHARGING-HAN-P014-C01",
+          "docId": "KB-CHARGING-HANDBOOK-V1",
+          "documentTitle": "Handbook of Electric Vehicle Charging Infrastructure Implementation (Version 1)",
+          "pageNumber": 14,
+          "retrievalScore": 54.27
+        }
+      ]
+    },
+    {
+      "id": "RET-06",
+      "category": "Electric two-wheelers",
+      "query": "global sales of electric two- and three-wheelers remain 15% receding sales in China",
+      "expectNoEvidence": false,
+      "expectedTargets": [
+        {
+          "docId": "KB-IEA-GEVO-2025",
+          "pages": [
+            57,
+            58
+          ]
+        }
+      ],
+      "passed": true,
+      "hitRank": 2,
+      "latencyMs": 26,
+      "topMatches": [
+        {
+          "evidenceId": "EVD-IEA-GEVO-202-P083-C02",
+          "docId": "KB-IEA-GEVO-2025",
+          "documentTitle": "Global EV Outlook 2025: Expanding sales in diverse markets",
+          "pageNumber": 83,
+          "retrievalScore": 72.53
+        },
+        {
+          "evidenceId": "EVD-IEA-GEVO-202-P057-C01",
+          "docId": "KB-IEA-GEVO-2025",
+          "documentTitle": "Global EV Outlook 2025: Expanding sales in diverse markets",
+          "pageNumber": 57,
+          "retrievalScore": 68.68
+        },
+        {
+          "evidenceId": "EVD-NITI-EV-200B-P020-C02",
+          "docId": "KB-NITI-EV-200B-2025",
+          "documentTitle": "Electric Vehicles in India: Unlocking a $200 Billion Opportunity",
+          "pageNumber": 20,
+          "retrievalScore": 54.84
+        }
+      ]
+    },
+    {
+      "id": "RET-07",
+      "category": "Electric three-wheelers",
+      "query": "India electric three-wheeler market growth surpass 1 million vehicles PM E-DRIVE 300 000 commercial",
+      "expectNoEvidence": false,
+      "expectedTargets": [
+        {
+          "docId": "KB-IEA-GEVO-2025",
+          "pages": [
+            60,
+            61
+          ]
+        }
+      ],
+      "passed": true,
+      "hitRank": 2,
+      "latencyMs": 68,
+      "topMatches": [
+        {
+          "evidenceId": "EVD-NITI-WRI-IEM-P030-C01",
+          "docId": "KB-NITI-WRI-IEMI-2025",
+          "documentTitle": "India Electric Mobility Index 2025: Tracking Electric Mobility Trends in Indian States",
+          "pageNumber": 30,
+          "retrievalScore": 74.7
+        },
+        {
+          "evidenceId": "EVD-IEA-GEVO-202-P060-C03",
+          "docId": "KB-IEA-GEVO-2025",
+          "documentTitle": "Global EV Outlook 2025: Expanding sales in diverse markets",
+          "pageNumber": 60,
+          "retrievalScore": 73.48
+        },
+        {
+          "evidenceId": "EVD-NITI-IEMI-20-P027-C02",
+          "docId": "KB-NITI-IEMI-2024",
+          "documentTitle": "India Electric Mobility Index 2024: Tracking Electric Mobility Trends in Indian States",
+          "pageNumber": 27,
+          "retrievalScore": 66.97
+        }
+      ]
+    },
+    {
+      "id": "RET-08",
+      "category": "Charging infrastructure",
+      "query": "Ministry of Power charging station in a grid of 3km x 3km and every 25km on highways",
+      "expectNoEvidence": false,
+      "expectedTargets": [
+        {
+          "docId": "KB-CHARGING-HANDBOOK-V1",
+          "pages": [
+            36
+          ]
+        }
+      ],
+      "passed": true,
+      "hitRank": 1,
+      "latencyMs": 28,
+      "topMatches": [
+        {
+          "evidenceId": "EVD-CHARGING-HAN-P036-C01",
+          "docId": "KB-CHARGING-HANDBOOK-V1",
+          "documentTitle": "Handbook of Electric Vehicle Charging Infrastructure Implementation (Version 1)",
+          "pageNumber": 36,
+          "retrievalScore": 93.32
+        }
+      ]
+    },
+    {
+      "id": "RET-09",
+      "category": "Charging infrastructure",
+      "query": "Single-phase AC chargers maximum power rating 7kW and three-phase AC chargers 22kW",
+      "expectNoEvidence": false,
+      "expectedTargets": [
+        {
+          "docId": "KB-CHARGING-HANDBOOK-V1",
+          "pages": [
+            16
+          ]
+        }
+      ],
+      "passed": true,
+      "hitRank": 1,
+      "latencyMs": 16,
+      "topMatches": [
+        {
+          "evidenceId": "EVD-CHARGING-HAN-P016-C02",
+          "docId": "KB-CHARGING-HANDBOOK-V1",
+          "documentTitle": "Handbook of Electric Vehicle Charging Infrastructure Implementation (Version 1)",
+          "pageNumber": 16,
+          "retrievalScore": 111.14
+        },
+        {
+          "evidenceId": "EVD-CHARGING-HAN-P067-C01",
+          "docId": "KB-CHARGING-HANDBOOK-V1",
+          "documentTitle": "Handbook of Electric Vehicle Charging Infrastructure Implementation (Version 1)",
+          "pageNumber": 67,
+          "retrievalScore": 65.3
+        },
+        {
+          "evidenceId": "EVD-CHARGING-HAN-P063-C04",
+          "docId": "KB-CHARGING-HANDBOOK-V1",
+          "documentTitle": "Handbook of Electric Vehicle Charging Infrastructure Implementation (Version 1)",
+          "pageNumber": 63,
+          "retrievalScore": 51.18
+        }
+      ]
+    },
+    {
+      "id": "RET-10",
+      "category": "Charging infrastructure",
+      "query": "Battery swapping feasible solution for commercial e-2W and e-3W fleets advantages barriers",
+      "expectNoEvidence": false,
+      "expectedTargets": [
+        {
+          "docId": "KB-CHARGING-HANDBOOK-V1",
+          "pages": [
+            18
+          ]
+        }
+      ],
+      "passed": true,
+      "hitRank": 1,
+      "latencyMs": 22,
+      "topMatches": [
+        {
+          "evidenceId": "EVD-CHARGING-HAN-P018-C01",
+          "docId": "KB-CHARGING-HANDBOOK-V1",
+          "documentTitle": "Handbook of Electric Vehicle Charging Infrastructure Implementation (Version 1)",
+          "pageNumber": 18,
+          "retrievalScore": 103.87
+        },
+        {
+          "evidenceId": "EVD-CHARGING-HAN-P014-C01",
+          "docId": "KB-CHARGING-HANDBOOK-V1",
+          "documentTitle": "Handbook of Electric Vehicle Charging Infrastructure Implementation (Version 1)",
+          "pageNumber": 14,
+          "retrievalScore": 65.6
+        },
+        {
+          "evidenceId": "EVD-CHARGING-HAN-P041-C02",
+          "docId": "KB-CHARGING-HANDBOOK-V1",
+          "documentTitle": "Handbook of Electric Vehicle Charging Infrastructure Implementation (Version 1)",
+          "pageNumber": 41,
+          "retrievalScore": 47.85
+        }
+      ]
+    },
+    {
+      "id": "RET-11",
+      "category": "Charging infrastructure",
+      "query": "Public chargers doubled since 2022 to reach more than 5 million China 65% share",
+      "expectNoEvidence": false,
+      "expectedTargets": [
+        {
+          "docId": "KB-IEA-GEVO-2025",
+          "pages": [
+            99
+          ]
+        }
+      ],
+      "passed": true,
+      "hitRank": 1,
+      "latencyMs": 18,
+      "topMatches": [
+        {
+          "evidenceId": "EVD-IEA-GEVO-202-P099-C01",
+          "docId": "KB-IEA-GEVO-2025",
+          "documentTitle": "Global EV Outlook 2025: Expanding sales in diverse markets",
+          "pageNumber": 99,
+          "retrievalScore": 63.04
+        },
+        {
+          "evidenceId": "EVD-IEA-GEVO-202-P102-C02",
+          "docId": "KB-IEA-GEVO-2025",
+          "documentTitle": "Global EV Outlook 2025: Expanding sales in diverse markets",
+          "pageNumber": 102,
+          "retrievalScore": 48.32
+        },
+        {
+          "evidenceId": "EVD-IEA-GEVO-202-P113-C02",
+          "docId": "KB-IEA-GEVO-2025",
+          "documentTitle": "Global EV Outlook 2025: Expanding sales in diverse markets",
+          "pageNumber": 113,
+          "retrievalScore": 43.29
+        }
+      ]
+    },
+    {
+      "id": "RET-12",
+      "category": "Policy and incentives",
+      "query": "FAME-1 allocation 895 crores FAME-2 11,500 crores PM e-Drive 10,900 crores",
+      "expectNoEvidence": false,
+      "expectedTargets": [
+        {
+          "docId": "KB-NITI-EV-200B-2025",
+          "pages": [
+            17
+          ]
+        }
+      ],
+      "passed": true,
+      "hitRank": 1,
+      "latencyMs": 14,
+      "topMatches": [
+        {
+          "evidenceId": "EVD-NITI-EV-200B-P017-C02",
+          "docId": "KB-NITI-EV-200B-2025",
+          "documentTitle": "Electric Vehicles in India: Unlocking a $200 Billion Opportunity",
+          "pageNumber": 17,
+          "retrievalScore": 110.15
+        },
+        {
+          "evidenceId": "EVD-NITI-WRI-IEM-P164-C03",
+          "docId": "KB-NITI-WRI-IEMI-2025",
+          "documentTitle": "India Electric Mobility Index 2025: Tracking Electric Mobility Trends in Indian States",
+          "pageNumber": 164,
+          "retrievalScore": 51.29
+        }
+      ]
+    },
+    {
+      "id": "RET-13",
+      "category": "Policy and incentives",
+      "query": "committed more than ₹90,000 crore FAME-I FAME-II PM E-DRIVE PM-eBus Sewa",
+      "expectNoEvidence": false,
+      "expectedTargets": [
+        {
+          "docId": "KB-NITI-WRI-IEMI-2025",
+          "pages": [
+            31
+          ]
+        }
+      ],
+      "passed": true,
+      "hitRank": 1,
+      "latencyMs": 19,
+      "topMatches": [
+        {
+          "evidenceId": "EVD-NITI-WRI-IEM-P031-C01",
+          "docId": "KB-NITI-WRI-IEMI-2025",
+          "documentTitle": "India Electric Mobility Index 2025: Tracking Electric Mobility Trends in Indian States",
+          "pageNumber": 31,
+          "retrievalScore": 136.32
+        },
+        {
+          "evidenceId": "EVD-NITI-WRI-IEM-P030-C01",
+          "docId": "KB-NITI-WRI-IEMI-2025",
+          "documentTitle": "India Electric Mobility Index 2025: Tracking Electric Mobility Trends in Indian States",
+          "pageNumber": 30,
+          "retrievalScore": 88.62
+        },
+        {
+          "evidenceId": "EVD-NITI-WRI-IEM-P164-C03",
+          "docId": "KB-NITI-WRI-IEMI-2025",
+          "documentTitle": "India Electric Mobility Index 2025: Tracking Electric Mobility Trends in Indian States",
+          "pageNumber": 164,
+          "retrievalScore": 78.16
+        }
+      ]
+    },
+    {
+      "id": "RET-14",
+      "category": "Historical vs forecast figures",
+      "query": "share of electric cars exceed 40% in 2030 United States 20% by 2030 Southeast Asia",
+      "expectNoEvidence": false,
+      "expectedTargets": [
+        {
+          "docId": "KB-IEA-GEVO-2025",
+          "pages": [
+            11
+          ]
+        }
+      ],
+      "passed": true,
+      "hitRank": 1,
+      "latencyMs": 28,
+      "topMatches": [
+        {
+          "evidenceId": "EVD-IEA-GEVO-202-P011-C02",
+          "docId": "KB-IEA-GEVO-2025",
+          "documentTitle": "Global EV Outlook 2025: Expanding sales in diverse markets",
+          "pageNumber": 11,
+          "retrievalScore": 58.33
+        },
+        {
+          "evidenceId": "EVD-IEA-GEVO-202-P037-C04",
+          "docId": "KB-IEA-GEVO-2025",
+          "documentTitle": "Global EV Outlook 2025: Expanding sales in diverse markets",
+          "pageNumber": 37,
+          "retrievalScore": 42.27
+        },
+        {
+          "evidenceId": "EVD-IEA-GEVO-202-P010-C02",
+          "docId": "KB-IEA-GEVO-2025",
+          "documentTitle": "Global EV Outlook 2025: Expanding sales in diverse markets",
+          "pageNumber": 10,
+          "retrievalScore": 41.86
+        }
+      ]
+    },
+    {
+      "id": "RET-15",
+      "category": "Geography-specific",
+      "query": "public charging points grew 35% in 2024 to over 1 million AFIR 150 kW Germany France",
+      "expectNoEvidence": false,
+      "expectedTargets": [
+        {
+          "docId": "KB-IEA-GEVO-2025",
+          "pages": [
+            99
+          ]
+        }
+      ],
+      "passed": true,
+      "hitRank": 1,
+      "latencyMs": 20,
+      "topMatches": [
+        {
+          "evidenceId": "EVD-IEA-GEVO-202-P099-C03",
+          "docId": "KB-IEA-GEVO-2025",
+          "documentTitle": "Global EV Outlook 2025: Expanding sales in diverse markets",
+          "pageNumber": 99,
+          "retrievalScore": 67.11
+        },
+        {
+          "evidenceId": "EVD-IEA-GEVO-202-P013-C03",
+          "docId": "KB-IEA-GEVO-2025",
+          "documentTitle": "Global EV Outlook 2025: Expanding sales in diverse markets",
+          "pageNumber": 13,
+          "retrievalScore": 51.43
+        },
+        {
+          "evidenceId": "EVD-IEA-GEVO-202-P104-C02",
+          "docId": "KB-IEA-GEVO-2025",
+          "documentTitle": "Global EV Outlook 2025: Expanding sales in diverse markets",
+          "pageNumber": 104,
+          "retrievalScore": 49.87
+        }
+      ]
+    },
+    {
+      "id": "RET-16",
+      "category": "Geography-specific",
+      "query": "As of October 2024 India had 25,000 public EV charging stations Karnataka Maharashtra Delhi",
+      "expectNoEvidence": false,
+      "expectedTargets": [
+        {
+          "docId": "KB-NITI-IEMI-2024",
+          "pages": [
+            27
+          ]
+        }
+      ],
+      "passed": true,
+      "hitRank": 1,
+      "latencyMs": 28,
+      "topMatches": [
+        {
+          "evidenceId": "EVD-NITI-IEMI-20-P027-C04",
+          "docId": "KB-NITI-IEMI-2024",
+          "documentTitle": "India Electric Mobility Index 2024: Tracking Electric Mobility Trends in Indian States",
+          "pageNumber": 27,
+          "retrievalScore": 66.33
+        },
+        {
+          "evidenceId": "EVD-NITI-IEMI-20-P051-C01",
+          "docId": "KB-NITI-IEMI-2024",
+          "documentTitle": "India Electric Mobility Index 2024: Tracking Electric Mobility Trends in Indian States",
+          "pageNumber": 51,
+          "retrievalScore": 47.9
+        },
+        {
+          "evidenceId": "EVD-NITI-IEMI-20-P048-C02",
+          "docId": "KB-NITI-IEMI-2024",
+          "documentTitle": "India Electric Mobility Index 2024: Tracking Electric Mobility Trends in Indian States",
+          "pageNumber": 48,
+          "retrievalScore": 34.56
+        }
+      ]
+    },
+    {
+      "id": "RET-17",
+      "category": "Ambiguous multi-document query",
+      "query": "EV charging infrastructure rollout India 2024",
+      "expectNoEvidence": false,
+      "expectedTargets": [
+        {
+          "docId": "KB-NITI-IEMI-2024",
+          "pages": [
+            27,
+            28
+          ]
+        },
+        {
+          "docId": "KB-IEA-GEVO-2025",
+          "pages": [
+            100
+          ]
+        },
+        {
+          "docId": "KB-CHARGING-HANDBOOK-V1",
+          "pages": [
+            9,
+            10,
+            35,
+            36
+          ]
+        },
+        {
+          "docId": "KB-NITI-WRI-IEMI-2025",
+          "pages": [
+            24,
+            39
+          ]
+        }
+      ],
+      "passed": false,
+      "hitRank": null,
+      "latencyMs": 32,
+      "topMatches": [
+        {
+          "evidenceId": "EVD-NITI-EV-200B-P024-C02",
+          "docId": "KB-NITI-EV-200B-2025",
+          "documentTitle": "Electric Vehicles in India: Unlocking a $200 Billion Opportunity",
+          "pageNumber": 24,
+          "retrievalScore": 43.46
+        },
+        {
+          "evidenceId": "EVD-NITI-EV-200B-P056-C02",
+          "docId": "KB-NITI-EV-200B-2025",
+          "documentTitle": "Electric Vehicles in India: Unlocking a $200 Billion Opportunity",
+          "pageNumber": 56,
+          "retrievalScore": 36.71
+        },
+        {
+          "evidenceId": "EVD-NITI-WRI-IEM-P047-C02",
+          "docId": "KB-NITI-WRI-IEMI-2025",
+          "documentTitle": "India Electric Mobility Index 2025: Tracking Electric Mobility Trends in Indian States",
+          "pageNumber": 47,
+          "retrievalScore": 35.72
+        }
+      ]
+    },
+    {
+      "id": "RET-18",
+      "category": "Unsupported / out-of-corpus",
+      "query": "cryogenic superconducting qubit gate fidelity error correction rates 2025",
+      "expectNoEvidence": true,
+      "noEvidenceReturned": true,
+      "passed": true,
+      "hitRank": null,
+      "latencyMs": 18,
+      "topMatches": []
+    },
+    {
+      "id": "RET-19",
+      "category": "Unsupported / out-of-corpus",
+      "query": "Brazilian Arabica coffee harvest export volume frost damage",
+      "expectNoEvidence": true,
+      "noEvidenceReturned": true,
+      "passed": true,
+      "hitRank": null,
+      "latencyMs": 4,
+      "topMatches": []
+    },
+    {
+      "id": "RET-20",
+      "category": "Unsupported / out-of-corpus",
+      "query": "confidential bilateral lithium hydroxide contract pricing per tonne Q4 2026",
+      "expectNoEvidence": true,
+      "noEvidenceReturned": true,
+      "passed": true,
+      "hitRank": null,
+      "latencyMs": 10,
+      "topMatches": []
+    }
+  ]
+}

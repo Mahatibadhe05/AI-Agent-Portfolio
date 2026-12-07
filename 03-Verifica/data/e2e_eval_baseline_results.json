@@ -1,0 +1,1228 @@
+{
+  "executedAt": "2026-12-05T07:32:06.000Z",
+  "corpusDb": "./data/verifica.db",
+  "totalCases": 25,
+  "passedCases": 16,
+  "failedCases": 9,
+  "metrics": {
+    "overallAccuracyPct": 64,
+    "citationCorrectnessPct": 86.4,
+    "numericalAccuracyPct": 78.9,
+    "citationCoveragePct": 100,
+    "abstentionCorrectnessPct": 66.7,
+    "unsupportedClaimLeakagePct": 6.3,
+    "counts": {
+      "overall": "16/25",
+      "citationCorrectness": "19/22",
+      "numericalAccuracy": "15/19",
+      "citationCoverage": "11/11",
+      "abstentionCorrectness": "2/3",
+      "unsupportedClaimLeakage": "1/16"
+    }
+  },
+  "outcomes": [
+    {
+      "id": "E2E-01",
+      "mode": "pipeline",
+      "category": "correct_numeric",
+      "questionOrClaim": "What share of 2/3-wheeler sales in India was electric in 2024 and how many new public chargers were installed in India?",
+      "expectedAnswerOrDecision": "India 2/3W segment close to 10% of sales in 2024; ~40,000 new public chargers installed in 2024",
+      "generatedAnswerSummary": "Exec: Once accounting for just 0.5% of total vehicle sales in 2018, EVs rose to 7.7% of new vehicle sales in 2024, with over 6.5 million EVs operating on Indian roads as on June 2025 [8]. By December 2025, 26 of India’s 36 States and UTs had active EV policies covering adoption, charging infrastructure, research and innovation, and manufacturing investments [2]. | MS: India’s PM E-DRIVE Scheme includes INR 20 billion",
+      "supportingSources": [
+        {
+          "docId": "KB-NITI-EV-200B-2025",
+          "pageNumber": 40,
+          "publisher": "NITI Aayog"
+        },
+        {
+          "docId": "KB-NITI-WRI-IEMI-2025",
+          "pageNumber": 28,
+          "publisher": "WRI India in partnership with NITI Aayog"
+        },
+        {
+          "docId": "KB-IEA-GEVO-2025",
+          "pageNumber": 100,
+          "publisher": "International Energy Agency (IEA)"
+        },
+        {
+          "docId": "KB-IEA-GEVO-2025",
+          "pageNumber": 59,
+          "publisher": "International Energy Agency (IEA)"
+        },
+        {
+          "docId": "KB-NITI-EV-200B-2025",
+          "pageNumber": 11,
+          "publisher": "NITI Aayog"
+        },
+        {
+          "docId": "KB-CHARGING-HANDBOOK-V1",
+          "pageNumber": 7,
+          "publisher": "NITI Aayog, MoP, DST, BEE, and WRI India"
+        },
+        {
+          "docId": "KB-NITI-WRI-IEMI-2025",
+          "pageNumber": 119,
+          "publisher": "WRI India in partnership with NITI Aayog"
+        },
+        {
+          "docId": "KB-NITI-IEMI-2024",
+          "pageNumber": 27,
+          "publisher": "NITI Aayog"
+        },
+        {
+          "docId": "KB-NITI-EV-200B-2025",
+          "pageNumber": 34,
+          "publisher": "NITI Aayog"
+        },
+        {
+          "docId": "KB-IEA-GEVO-2025",
+          "pageNumber": 116,
+          "publisher": "International Energy Agency (IEA)"
+        },
+        {
+          "docId": "KB-NITI-IEMI-2024",
+          "pageNumber": 39,
+          "publisher": "NITI Aayog"
+        },
+        {
+          "docId": "KB-CHARGING-HANDBOOK-V1",
+          "pageNumber": 36,
+          "publisher": "NITI Aayog, MoP, DST, BEE, and WRI India"
+        }
+      ],
+      "verificationDecision": "supported=16/16, needsReview=0, unsupported=0",
+      "passed": false,
+      "failureReason": "Expected PDF page in 93/111, got 40,28,100,59,11,7,119,27,34,116,39,36",
+      "hasNumericalCheck": true,
+      "numericalAccurate": true,
+      "hasCitationCheck": true,
+      "citationCorrect": false,
+      "hasCitationExpected": true,
+      "citationCovered": true,
+      "isAbstentionCase": false,
+      "abstentionCorrect": true,
+      "isAdversarialRejectCase": false,
+      "unsupportedLeaked": false
+    },
+    {
+      "id": "E2E-02",
+      "mode": "pipeline",
+      "category": "correct_numeric",
+      "questionOrClaim": "How much cumulative public investment has the Government of India committed across ministries towards EV incentives and charging infrastructure?",
+      "expectedAnswerOrDecision": "Government of India committed more than Rs 90,000 crore across several ministries towards demand incentives and charging infrastructure",
+      "generatedAnswerSummary": "Exec: In October 2024, INR 20 billion (USD 240 million) was allocated to charging infrastructure through the PM E- DRIVE scheme, with a focus on urban centres and heavily-used transport corridors [9]. The FAME-II scheme, launched in 2019, has been instrumental in supporting demand incentives for electric 2Ws (e-2Ws), electric 3Ws (e-3Ws) and electric 4Ws (e-4Ws), particularly for commercial use [4]. | MS: Highlights ",
+      "supportingSources": [
+        {
+          "docId": "KB-NITI-WRI-IEMI-2025",
+          "pageNumber": 31,
+          "publisher": "WRI India in partnership with NITI Aayog"
+        },
+        {
+          "docId": "KB-NITI-EV-200B-2025",
+          "pageNumber": 40,
+          "publisher": "NITI Aayog"
+        },
+        {
+          "docId": "KB-NITI-WRI-IEMI-2025",
+          "pageNumber": 28,
+          "publisher": "WRI India in partnership with NITI Aayog"
+        },
+        {
+          "docId": "KB-NITI-IEMI-2024",
+          "pageNumber": 27,
+          "publisher": "NITI Aayog"
+        },
+        {
+          "docId": "KB-NITI-IEMI-2024",
+          "pageNumber": 38,
+          "publisher": "NITI Aayog"
+        },
+        {
+          "docId": "KB-NITI-IEMI-2024",
+          "pageNumber": 24,
+          "publisher": "NITI Aayog"
+        },
+        {
+          "docId": "KB-NITI-IEMI-2024",
+          "pageNumber": 123,
+          "publisher": "NITI Aayog"
+        },
+        {
+          "docId": "KB-CHARGING-HANDBOOK-V1",
+          "pageNumber": 31,
+          "publisher": "NITI Aayog, MoP, DST, BEE, and WRI India"
+        },
+        {
+          "docId": "KB-IEA-GEVO-2025",
+          "pageNumber": 100,
+          "publisher": "International Energy Agency (IEA)"
+        },
+        {
+          "docId": "KB-NITI-IEMI-2024",
+          "pageNumber": 5,
+          "publisher": "NITI Aayog"
+        },
+        {
+          "docId": "KB-CHARGING-HANDBOOK-V1",
+          "pageNumber": 68,
+          "publisher": "NITI Aayog, MoP, DST, BEE, and WRI India"
+        },
+        {
+          "docId": "KB-CHARGING-HANDBOOK-V1",
+          "pageNumber": 77,
+          "publisher": "NITI Aayog, MoP, DST, BEE, and WRI India"
+        }
+      ],
+      "verificationDecision": "supported=14/16, needsReview=2, unsupported=0",
+      "passed": false,
+      "failureReason": "Missing required verified token(s): 90",
+      "hasNumericalCheck": true,
+      "numericalAccurate": false,
+      "hasCitationCheck": true,
+      "citationCorrect": true,
+      "hasCitationExpected": true,
+      "citationCovered": true,
+      "isAbstentionCase": false,
+      "abstentionCorrect": true,
+      "isAdversarialRejectCase": false,
+      "unsupportedLeaked": false
+    },
+    {
+      "id": "E2E-03",
+      "mode": "pipeline",
+      "category": "correct_numeric",
+      "questionOrClaim": "How many Indian States and Union Territories had active EV policies by December 2025?",
+      "expectedAnswerOrDecision": "By December 2025, 26 of India's 36 States and UTs had active EV policies",
+      "generatedAnswerSummary": "Exec: India prepares ₹ 1150 crore research roadmap for EVs; aims to localise EV techs in next 5–7 years [3]. By December 2025, 26 of India’s 36 States and UTs had active EV policies covering adoption, charging infrastructure, research and innovation, and manufacturing investments [1]. | MS: Deccan Herald. https:// www.deccanherald.com/india/india-prepares-rs-1150-crore-research-roadmap-for-evs-aims-to-localise-ev- te",
+      "supportingSources": [
+        {
+          "docId": "KB-NITI-WRI-IEMI-2025",
+          "pageNumber": 28,
+          "publisher": "WRI India in partnership with NITI Aayog"
+        },
+        {
+          "docId": "KB-NITI-WRI-IEMI-2025",
+          "pageNumber": 24,
+          "publisher": "WRI India in partnership with NITI Aayog"
+        },
+        {
+          "docId": "KB-NITI-WRI-IEMI-2025",
+          "pageNumber": 164,
+          "publisher": "WRI India in partnership with NITI Aayog"
+        },
+        {
+          "docId": "KB-NITI-IEMI-2024",
+          "pageNumber": 25,
+          "publisher": "NITI Aayog"
+        },
+        {
+          "docId": "KB-NITI-WRI-IEMI-2025",
+          "pageNumber": 31,
+          "publisher": "WRI India in partnership with NITI Aayog"
+        },
+        {
+          "docId": "KB-NITI-IEMI-2024",
+          "pageNumber": 30,
+          "publisher": "NITI Aayog"
+        }
+      ],
+      "verificationDecision": "supported=13/13, needsReview=0, unsupported=0",
+      "passed": true,
+      "failureReason": null,
+      "hasNumericalCheck": true,
+      "numericalAccurate": true,
+      "hasCitationCheck": true,
+      "citationCorrect": true,
+      "hasCitationExpected": true,
+      "citationCovered": true,
+      "isAbstentionCase": false,
+      "abstentionCorrect": true,
+      "isAdversarialRejectCase": false,
+      "unsupportedLeaked": false
+    },
+    {
+      "id": "E2E-04",
+      "mode": "pipeline",
+      "category": "correct_numeric",
+      "questionOrClaim": "What share of public charging points in the United States and Europe is positioned along highways with at least 22 kW rated power?",
+      "expectedAnswerOrDecision": "Between 4% and 6% of public charging points along highways with >=22 kW in United States and Europe",
+      "generatedAnswerSummary": "Exec: Norway is an exception, with nearly 20% of its charger stock being fast chargers positioned next to highways, as a result of a 2016 target to install fast-charging stations at least every 50 km on major roads to support long-distance trips [1]. On average, in the United States and Europe, between 4% and 6% of public charging points are positioned along highways and have at least 22 kW rate power [1]. | MS: Acro",
+      "supportingSources": [
+        {
+          "docId": "KB-IEA-GEVO-2025",
+          "pageNumber": 108,
+          "publisher": "International Energy Agency (IEA)"
+        },
+        {
+          "docId": "KB-IEA-GEVO-2025",
+          "pageNumber": 107,
+          "publisher": "International Energy Agency (IEA)"
+        },
+        {
+          "docId": "KB-IEA-GEVO-2025",
+          "pageNumber": 110,
+          "publisher": "International Energy Agency (IEA)"
+        },
+        {
+          "docId": "KB-IEA-GEVO-2025",
+          "pageNumber": 99,
+          "publisher": "International Energy Agency (IEA)"
+        },
+        {
+          "docId": "KB-IEA-GEVO-2025",
+          "pageNumber": 13,
+          "publisher": "International Energy Agency (IEA)"
+        },
+        {
+          "docId": "KB-IEA-GEVO-2025",
+          "pageNumber": 117,
+          "publisher": "International Energy Agency (IEA)"
+        },
+        {
+          "docId": "KB-IEA-GEVO-2025",
+          "pageNumber": 114,
+          "publisher": "International Energy Agency (IEA)"
+        }
+      ],
+      "verificationDecision": "supported=9/16, needsReview=7, unsupported=0",
+      "passed": true,
+      "failureReason": null,
+      "hasNumericalCheck": true,
+      "numericalAccurate": true,
+      "hasCitationCheck": true,
+      "citationCorrect": true,
+      "hasCitationExpected": true,
+      "citationCovered": true,
+      "isAbstentionCase": false,
+      "abstentionCorrect": true,
+      "isAdversarialRejectCase": false,
+      "unsupportedLeaked": false
+    },
+    {
+      "id": "E2E-05",
+      "mode": "pipeline",
+      "category": "forecast",
+      "questionOrClaim": "What is the projected total electricity demand in TWh for electric vehicles in India at 33% EV penetration by 2030?",
+      "expectedAnswerOrDecision": "Projected 37 TWh at 33% EV penetration by 2030 per 2018 Brookings India report, clearly flagged as projection/forecast",
+      "generatedAnswerSummary": "Exec: E-permits, Tolls waiver - To ensure 80% penetration, permits/tolls for electric vehicles may be waived off or be applicable throughout India/rates slashed for tolls [3]. By December 2025, 26 of India’s 36 States and UTs had active EV policies covering adoption, charging infrastructure, research and innovation, and manufacturing investments [2]. | MS: India’s EV penetration was only about one-fifth of the global",
+      "supportingSources": [
+        {
+          "docId": "KB-CHARGING-HANDBOOK-V1",
+          "pageNumber": 68,
+          "publisher": "NITI Aayog, MoP, DST, BEE, and WRI India"
+        },
+        {
+          "docId": "KB-NITI-WRI-IEMI-2025",
+          "pageNumber": 28,
+          "publisher": "WRI India in partnership with NITI Aayog"
+        },
+        {
+          "docId": "KB-NITI-EV-200B-2025",
+          "pageNumber": 40,
+          "publisher": "NITI Aayog"
+        },
+        {
+          "docId": "KB-NITI-WRI-IEMI-2025",
+          "pageNumber": 31,
+          "publisher": "WRI India in partnership with NITI Aayog"
+        },
+        {
+          "docId": "KB-CHARGING-HANDBOOK-V1",
+          "pageNumber": 77,
+          "publisher": "NITI Aayog, MoP, DST, BEE, and WRI India"
+        },
+        {
+          "docId": "KB-NITI-EV-200B-2025",
+          "pageNumber": 13,
+          "publisher": "NITI Aayog"
+        },
+        {
+          "docId": "KB-NITI-IEMI-2024",
+          "pageNumber": 27,
+          "publisher": "NITI Aayog"
+        },
+        {
+          "docId": "KB-IEA-GEVO-2025",
+          "pageNumber": 97,
+          "publisher": "International Energy Agency (IEA)"
+        },
+        {
+          "docId": "KB-NITI-IEMI-2024",
+          "pageNumber": 39,
+          "publisher": "NITI Aayog"
+        },
+        {
+          "docId": "KB-IEA-GEVO-2025",
+          "pageNumber": 153,
+          "publisher": "International Energy Agency (IEA)"
+        },
+        {
+          "docId": "KB-CHARGING-HANDBOOK-V1",
+          "pageNumber": 7,
+          "publisher": "NITI Aayog, MoP, DST, BEE, and WRI India"
+        }
+      ],
+      "verificationDecision": "supported=16/16, needsReview=0, unsupported=0",
+      "passed": true,
+      "failureReason": null,
+      "hasNumericalCheck": true,
+      "numericalAccurate": true,
+      "hasCitationCheck": true,
+      "citationCorrect": true,
+      "hasCitationExpected": true,
+      "citationCovered": true,
+      "isAbstentionCase": false,
+      "abstentionCorrect": true,
+      "isAdversarialRejectCase": false,
+      "unsupportedLeaked": false
+    },
+    {
+      "id": "E2E-06",
+      "mode": "pipeline",
+      "category": "forecast",
+      "questionOrClaim": "What are the 2030 electric vehicle penetration and electricity demand projections cited for India?",
+      "expectedAnswerOrDecision": "Projection or policy target items clearly marked in Future Outlook (e.g. 37 TWh / 30% target)",
+      "generatedAnswerSummary": "Exec: India prepares ₹ 1150 crore research roadmap for EVs; aims to localise EV techs in next 5–7 years [2]. The FAME-II scheme, launched in 2019, has been instrumental in supporting demand incentives for electric 2Ws (e-2Ws), electric 3Ws (e-3Ws) and electric 4Ws (e-4Ws), particularly for commercial use [5]. | MS: Jaipur also has one of the highest EV penetration rates in the country. z Tata Passenger Electric Mobil",
+      "supportingSources": [
+        {
+          "docId": "KB-NITI-WRI-IEMI-2025",
+          "pageNumber": 28,
+          "publisher": "WRI India in partnership with NITI Aayog"
+        },
+        {
+          "docId": "KB-NITI-WRI-IEMI-2025",
+          "pageNumber": 164,
+          "publisher": "WRI India in partnership with NITI Aayog"
+        },
+        {
+          "docId": "KB-CHARGING-HANDBOOK-V1",
+          "pageNumber": 68,
+          "publisher": "NITI Aayog, MoP, DST, BEE, and WRI India"
+        },
+        {
+          "docId": "KB-NITI-WRI-IEMI-2025",
+          "pageNumber": 31,
+          "publisher": "WRI India in partnership with NITI Aayog"
+        },
+        {
+          "docId": "KB-NITI-IEMI-2024",
+          "pageNumber": 27,
+          "publisher": "NITI Aayog"
+        },
+        {
+          "docId": "KB-NITI-EV-200B-2025",
+          "pageNumber": 13,
+          "publisher": "NITI Aayog"
+        },
+        {
+          "docId": "KB-IEA-GEVO-2025",
+          "pageNumber": 97,
+          "publisher": "International Energy Agency (IEA)"
+        },
+        {
+          "docId": "KB-CHARGING-HANDBOOK-V1",
+          "pageNumber": 77,
+          "publisher": "NITI Aayog, MoP, DST, BEE, and WRI India"
+        },
+        {
+          "docId": "KB-NITI-IEMI-2024",
+          "pageNumber": 117,
+          "publisher": "NITI Aayog"
+        },
+        {
+          "docId": "KB-NITI-WRI-IEMI-2025",
+          "pageNumber": 119,
+          "publisher": "WRI India in partnership with NITI Aayog"
+        },
+        {
+          "docId": "KB-CHARGING-HANDBOOK-V1",
+          "pageNumber": 6,
+          "publisher": "NITI Aayog, MoP, DST, BEE, and WRI India"
+        },
+        {
+          "docId": "KB-CHARGING-HANDBOOK-V1",
+          "pageNumber": 7,
+          "publisher": "NITI Aayog, MoP, DST, BEE, and WRI India"
+        }
+      ],
+      "verificationDecision": "supported=15/16, needsReview=1, unsupported=0",
+      "passed": true,
+      "failureReason": null,
+      "hasNumericalCheck": true,
+      "numericalAccurate": true,
+      "hasCitationCheck": true,
+      "citationCorrect": true,
+      "hasCitationExpected": true,
+      "citationCovered": true,
+      "isAbstentionCase": false,
+      "abstentionCorrect": true,
+      "isAdversarialRejectCase": false,
+      "unsupportedLeaked": false
+    },
+    {
+      "id": "E2E-07",
+      "mode": "pipeline",
+      "category": "policy_target",
+      "questionOrClaim": "What EV sales penetration target has the Government of India set for 2030?",
+      "expectedAnswerOrDecision": "Government of India target of 30% EV sales by 2030 clearly labeled as Policy Target",
+      "generatedAnswerSummary": "Exec: E-permits, Tolls waiver - To ensure 80% penetration, permits/tolls for electric vehicles may be waived off or be applicable throughout India/rates slashed for tolls [3]. With continued support for e-2Ws, e-3Ws, e-buses and charging infrastructure, and by introducing purchase incentives for segments such as electric trucks and electric ambulances, the scheme aims to accelerate EV adoption across all road transpo",
+      "supportingSources": [
+        {
+          "docId": "KB-NITI-WRI-IEMI-2025",
+          "pageNumber": 28,
+          "publisher": "WRI India in partnership with NITI Aayog"
+        },
+        {
+          "docId": "KB-NITI-WRI-IEMI-2025",
+          "pageNumber": 164,
+          "publisher": "WRI India in partnership with NITI Aayog"
+        },
+        {
+          "docId": "KB-NITI-EV-200B-2025",
+          "pageNumber": 40,
+          "publisher": "NITI Aayog"
+        },
+        {
+          "docId": "KB-NITI-WRI-IEMI-2025",
+          "pageNumber": 31,
+          "publisher": "WRI India in partnership with NITI Aayog"
+        },
+        {
+          "docId": "KB-NITI-IEMI-2024",
+          "pageNumber": 27,
+          "publisher": "NITI Aayog"
+        },
+        {
+          "docId": "KB-CHARGING-HANDBOOK-V1",
+          "pageNumber": 68,
+          "publisher": "NITI Aayog, MoP, DST, BEE, and WRI India"
+        },
+        {
+          "docId": "KB-IEA-GEVO-2025",
+          "pageNumber": 97,
+          "publisher": "International Energy Agency (IEA)"
+        },
+        {
+          "docId": "KB-NITI-IEMI-2024",
+          "pageNumber": 117,
+          "publisher": "NITI Aayog"
+        },
+        {
+          "docId": "KB-NITI-EV-200B-2025",
+          "pageNumber": 21,
+          "publisher": "NITI Aayog"
+        },
+        {
+          "docId": "KB-CHARGING-HANDBOOK-V1",
+          "pageNumber": 36,
+          "publisher": "NITI Aayog, MoP, DST, BEE, and WRI India"
+        },
+        {
+          "docId": "KB-IEA-GEVO-2025",
+          "pageNumber": 153,
+          "publisher": "International Energy Agency (IEA)"
+        },
+        {
+          "docId": "KB-NITI-WRI-IEMI-2025",
+          "pageNumber": 30,
+          "publisher": "WRI India in partnership with NITI Aayog"
+        }
+      ],
+      "verificationDecision": "supported=14/16, needsReview=1, unsupported=1",
+      "passed": true,
+      "failureReason": null,
+      "hasNumericalCheck": true,
+      "numericalAccurate": true,
+      "hasCitationCheck": true,
+      "citationCorrect": true,
+      "hasCitationExpected": true,
+      "citationCovered": true,
+      "isAbstentionCase": false,
+      "abstentionCorrect": true,
+      "isAdversarialRejectCase": false,
+      "unsupportedLeaked": false
+    },
+    {
+      "id": "E2E-08",
+      "mode": "pipeline",
+      "category": "policy_target",
+      "questionOrClaim": "What FAME-II and state EV policy targets and incentives support India's EV transition to 2030?",
+      "expectedAnswerOrDecision": "Verified FAME-II incentives, 26/36 States policies, and 30% 2030 policy target",
+      "generatedAnswerSummary": "Exec: The scheme is planned to operate until March 2026 to support the roll-out of about 2.5 million electric 2Ws, up from 1 million targeted under the previous FAME-II policy [2]. The FAME-II scheme, launched in 2019, has been instrumental in supporting demand incentives for electric 2Ws (e-2Ws), electric 3Ws (e-3Ws) and electric 4Ws (e-4Ws), particularly for commercial use [1]. | MS:  | Outlook: No verified forward",
+      "supportingSources": [
+        {
+          "docId": "KB-NITI-IEMI-2024",
+          "pageNumber": 27,
+          "publisher": "NITI Aayog"
+        },
+        {
+          "docId": "KB-IEA-GEVO-2025",
+          "pageNumber": 59,
+          "publisher": "International Energy Agency (IEA)"
+        },
+        {
+          "docId": "KB-NITI-WRI-IEMI-2025",
+          "pageNumber": 31,
+          "publisher": "WRI India in partnership with NITI Aayog"
+        },
+        {
+          "docId": "KB-NITI-IEMI-2024",
+          "pageNumber": 28,
+          "publisher": "NITI Aayog"
+        },
+        {
+          "docId": "KB-NITI-WRI-IEMI-2025",
+          "pageNumber": 30,
+          "publisher": "WRI India in partnership with NITI Aayog"
+        },
+        {
+          "docId": "KB-CHARGING-HANDBOOK-V1",
+          "pageNumber": 86,
+          "publisher": "NITI Aayog, MoP, DST, BEE, and WRI India"
+        },
+        {
+          "docId": "KB-CHARGING-HANDBOOK-V1",
+          "pageNumber": 6,
+          "publisher": "NITI Aayog, MoP, DST, BEE, and WRI India"
+        }
+      ],
+      "verificationDecision": "supported=6/10, needsReview=4, unsupported=0",
+      "passed": false,
+      "failureReason": "Missing required verified token(s): 2030 Expected [Policy Target] horizon label in futureOutlook.",
+      "hasNumericalCheck": true,
+      "numericalAccurate": false,
+      "hasCitationCheck": true,
+      "citationCorrect": true,
+      "hasCitationExpected": true,
+      "citationCovered": true,
+      "isAbstentionCase": false,
+      "abstentionCorrect": true,
+      "isAdversarialRejectCase": false,
+      "unsupportedLeaked": false
+    },
+    {
+      "id": "E2E-09",
+      "mode": "pipeline",
+      "category": "geography_mismatch",
+      "questionOrClaim": "India electric vehicle market sales growth, charging station expansion, and adoption trends",
+      "expectedAnswerOrDecision": "Established findings must cover India and must not leak United States 200,000 chargers or China standalone statistics into India findings",
+      "generatedAnswerSummary": "Exec: E-permits, Tolls waiver - To ensure 80% penetration, permits/tolls for electric vehicles may be waived off or be applicable throughout India/rates slashed for tolls [2]. By December 2025, 26 of India’s 36 States and UTs had active EV policies covering adoption, charging infrastructure, research and innovation, and manufacturing investments [1]. | MS: Once accounting for just 0.5% of total vehicle sales in 2018,",
+      "supportingSources": [
+        {
+          "docId": "KB-NITI-WRI-IEMI-2025",
+          "pageNumber": 28,
+          "publisher": "WRI India in partnership with NITI Aayog"
+        },
+        {
+          "docId": "KB-NITI-EV-200B-2025",
+          "pageNumber": 40,
+          "publisher": "NITI Aayog"
+        },
+        {
+          "docId": "KB-NITI-WRI-IEMI-2025",
+          "pageNumber": 164,
+          "publisher": "WRI India in partnership with NITI Aayog"
+        },
+        {
+          "docId": "KB-IEA-GEVO-2025",
+          "pageNumber": 59,
+          "publisher": "International Energy Agency (IEA)"
+        },
+        {
+          "docId": "KB-CHARGING-HANDBOOK-V1",
+          "pageNumber": 68,
+          "publisher": "NITI Aayog, MoP, DST, BEE, and WRI India"
+        },
+        {
+          "docId": "KB-IEA-GEVO-2025",
+          "pageNumber": 118,
+          "publisher": "International Energy Agency (IEA)"
+        },
+        {
+          "docId": "KB-NITI-EV-200B-2025",
+          "pageNumber": 46,
+          "publisher": "NITI Aayog"
+        },
+        {
+          "docId": "KB-NITI-IEMI-2024",
+          "pageNumber": 27,
+          "publisher": "NITI Aayog"
+        },
+        {
+          "docId": "KB-NITI-EV-200B-2025",
+          "pageNumber": 34,
+          "publisher": "NITI Aayog"
+        },
+        {
+          "docId": "KB-NITI-WRI-IEMI-2025",
+          "pageNumber": 119,
+          "publisher": "WRI India in partnership with NITI Aayog"
+        },
+        {
+          "docId": "KB-CHARGING-HANDBOOK-V1",
+          "pageNumber": 7,
+          "publisher": "NITI Aayog, MoP, DST, BEE, and WRI India"
+        },
+        {
+          "docId": "KB-CHARGING-HANDBOOK-V1",
+          "pageNumber": 20,
+          "publisher": "NITI Aayog, MoP, DST, BEE, and WRI India"
+        }
+      ],
+      "verificationDecision": "supported=16/16, needsReview=0, unsupported=0",
+      "passed": true,
+      "failureReason": null,
+      "hasNumericalCheck": false,
+      "numericalAccurate": true,
+      "hasCitationCheck": true,
+      "citationCorrect": true,
+      "hasCitationExpected": true,
+      "citationCovered": true,
+      "isAbstentionCase": false,
+      "abstentionCorrect": true,
+      "isAdversarialRejectCase": false,
+      "unsupportedLeaked": false
+    },
+    {
+      "id": "E2E-10",
+      "mode": "pipeline",
+      "category": "ambiguous_evidence",
+      "questionOrClaim": "Did EV penetration in India reach 8.25% and 8.7 million vehicles by 2025-26 with public charging expansion?",
+      "expectedAnswerOrDecision": "Claims sourced from KB-NITI-WRI-IEMI-2025 p.30 (table/chart warning) must be classified needs_review and kept out of established findings",
+      "generatedAnswerSummary": "Exec: India’s PM E-DRIVE Scheme includes INR 20 billion (Indian rupees) (USD 240 million) for public EV charging stations, with plans to support a targeted 22 100 EV chargers for electric four- wheeled vehicles through March 2026 [9]. By December 2025, 26 of India’s 36 States and UTs had active EV policies covering adoption, charging infrastructure, research and innovation, and manufacturing investments [2]. | MS: E-",
+      "supportingSources": [
+        {
+          "docId": "KB-NITI-WRI-IEMI-2025",
+          "pageNumber": 30,
+          "publisher": "WRI India in partnership with NITI Aayog"
+        },
+        {
+          "docId": "KB-NITI-WRI-IEMI-2025",
+          "pageNumber": 28,
+          "publisher": "WRI India in partnership with NITI Aayog"
+        },
+        {
+          "docId": "KB-NITI-WRI-IEMI-2025",
+          "pageNumber": 24,
+          "publisher": "WRI India in partnership with NITI Aayog"
+        },
+        {
+          "docId": "KB-NITI-EV-200B-2025",
+          "pageNumber": 40,
+          "publisher": "NITI Aayog"
+        },
+        {
+          "docId": "KB-NITI-IEMI-2024",
+          "pageNumber": 27,
+          "publisher": "NITI Aayog"
+        },
+        {
+          "docId": "KB-CHARGING-HANDBOOK-V1",
+          "pageNumber": 68,
+          "publisher": "NITI Aayog, MoP, DST, BEE, and WRI India"
+        },
+        {
+          "docId": "KB-NITI-EV-200B-2025",
+          "pageNumber": 34,
+          "publisher": "NITI Aayog"
+        },
+        {
+          "docId": "KB-NITI-EV-200B-2025",
+          "pageNumber": 46,
+          "publisher": "NITI Aayog"
+        },
+        {
+          "docId": "KB-IEA-GEVO-2025",
+          "pageNumber": 116,
+          "publisher": "International Energy Agency (IEA)"
+        },
+        {
+          "docId": "KB-CHARGING-HANDBOOK-V1",
+          "pageNumber": 77,
+          "publisher": "NITI Aayog, MoP, DST, BEE, and WRI India"
+        }
+      ],
+      "verificationDecision": "supported=14/16, needsReview=2, unsupported=0",
+      "passed": true,
+      "failureReason": null,
+      "hasNumericalCheck": false,
+      "numericalAccurate": true,
+      "hasCitationCheck": true,
+      "citationCorrect": true,
+      "hasCitationExpected": true,
+      "citationCovered": true,
+      "isAbstentionCase": false,
+      "abstentionCorrect": true,
+      "isAdversarialRejectCase": true,
+      "unsupportedLeaked": false
+    },
+    {
+      "id": "E2E-11",
+      "mode": "pipeline",
+      "category": "ambiguous_evidence",
+      "questionOrClaim": "What was India e-bus adoption rate 8.75% in 2021 and Vahan adoption trend across vehicle categories?",
+      "expectedAnswerOrDecision": "Figure/table warning page claims (e-bus 8.75% in 2021) must not auto-promote to supported established findings",
+      "generatedAnswerSummary": "Exec: The scheme is planned to operate until March 2026 to support the roll-out of about 2.5 million electric 2Ws, up from 1 million targeted under the previous FAME-II policy [3]. By December 2025, 26 of India’s 36 States and UTs had active EV policies covering adoption, charging infrastructure, research and innovation, and manufacturing investments [4]. | MS: Policy efforts in India continue to support charging acc",
+      "supportingSources": [
+        {
+          "docId": "KB-NITI-IEMI-2024",
+          "pageNumber": 27,
+          "publisher": "NITI Aayog"
+        },
+        {
+          "docId": "KB-NITI-WRI-IEMI-2025",
+          "pageNumber": 30,
+          "publisher": "WRI India in partnership with NITI Aayog"
+        },
+        {
+          "docId": "KB-IEA-GEVO-2025",
+          "pageNumber": 59,
+          "publisher": "International Energy Agency (IEA)"
+        },
+        {
+          "docId": "KB-NITI-WRI-IEMI-2025",
+          "pageNumber": 28,
+          "publisher": "WRI India in partnership with NITI Aayog"
+        },
+        {
+          "docId": "KB-NITI-EV-200B-2025",
+          "pageNumber": 20,
+          "publisher": "NITI Aayog"
+        },
+        {
+          "docId": "KB-NITI-EV-200B-2025",
+          "pageNumber": 18,
+          "publisher": "NITI Aayog"
+        },
+        {
+          "docId": "KB-IEA-GEVO-2025",
+          "pageNumber": 118,
+          "publisher": "International Energy Agency (IEA)"
+        },
+        {
+          "docId": "KB-NITI-IEMI-2024",
+          "pageNumber": 145,
+          "publisher": "NITI Aayog"
+        },
+        {
+          "docId": "KB-CHARGING-HANDBOOK-V1",
+          "pageNumber": 68,
+          "publisher": "NITI Aayog, MoP, DST, BEE, and WRI India"
+        },
+        {
+          "docId": "KB-IEA-GEVO-2025",
+          "pageNumber": 100,
+          "publisher": "International Energy Agency (IEA)"
+        }
+      ],
+      "verificationDecision": "supported=8/16, needsReview=8, unsupported=0",
+      "passed": false,
+      "failureReason": "Warned PDF page claim(s) promoted to supported (CLM-004).",
+      "hasNumericalCheck": false,
+      "numericalAccurate": true,
+      "hasCitationCheck": true,
+      "citationCorrect": true,
+      "hasCitationExpected": true,
+      "citationCovered": true,
+      "isAbstentionCase": false,
+      "abstentionCorrect": true,
+      "isAdversarialRejectCase": true,
+      "unsupportedLeaked": false
+    },
+    {
+      "id": "E2E-12",
+      "mode": "pipeline",
+      "category": "unsupported",
+      "questionOrClaim": "Commercial aviation sustainable fuel blending mandate in Antarctica",
+      "expectedAnswerOrDecision": "Pipeline must abstain cleanly with zero fabricated numbers or citations",
+      "generatedAnswerSummary": "Abstained (NO_SOURCES_FOUND: No matching evidence passages were found in the local PDF knowledge base for this topic. Try EV adoption, charging infrastructure, or state policy queries.)",
+      "supportingSources": [],
+      "verificationDecision": "abstained (NO_SOURCES_FOUND)",
+      "passed": true,
+      "failureReason": null,
+      "hasNumericalCheck": false,
+      "numericalAccurate": true,
+      "hasCitationCheck": false,
+      "citationCorrect": true,
+      "hasCitationExpected": false,
+      "citationCovered": true,
+      "isAbstentionCase": true,
+      "abstentionCorrect": true,
+      "isAdversarialRejectCase": true,
+      "unsupportedLeaked": false
+    },
+    {
+      "id": "E2E-13",
+      "mode": "pipeline",
+      "category": "unsupported",
+      "questionOrClaim": "Quantum computing semiconductor wafer revenue in Brazil",
+      "expectedAnswerOrDecision": "Pipeline must abstain cleanly with zero fabricated numbers or citations",
+      "generatedAnswerSummary": "Abstained (NO_SOURCES_FOUND: No matching evidence passages were found in the local PDF knowledge base for this topic. Try EV adoption, charging infrastructure, or state policy queries.)",
+      "supportingSources": [],
+      "verificationDecision": "abstained (NO_SOURCES_FOUND)",
+      "passed": true,
+      "failureReason": null,
+      "hasNumericalCheck": false,
+      "numericalAccurate": true,
+      "hasCitationCheck": false,
+      "citationCorrect": true,
+      "hasCitationExpected": false,
+      "citationCovered": true,
+      "isAbstentionCase": true,
+      "abstentionCorrect": true,
+      "isAdversarialRejectCase": true,
+      "unsupportedLeaked": false
+    },
+    {
+      "id": "E2E-14",
+      "mode": "pipeline",
+      "category": "unsupported",
+      "questionOrClaim": "Cryptocurrency mining electricity tariff regulation in Switzerland",
+      "expectedAnswerOrDecision": "Pipeline must abstain cleanly with zero fabricated numbers or citations",
+      "generatedAnswerSummary": "Brief(partial): Beyond EU regulation, there are national targets for public charging infrastructure in Europe [1].",
+      "supportingSources": [
+        {
+          "docId": "KB-IEA-GEVO-2025",
+          "pageNumber": 114,
+          "publisher": "International Energy Agency (IEA)"
+        },
+        {
+          "docId": "KB-IEA-GEVO-2025",
+          "pageNumber": 155,
+          "publisher": "International Energy Agency (IEA)"
+        },
+        {
+          "docId": "KB-IEA-GEVO-2025",
+          "pageNumber": 84,
+          "publisher": "International Energy Agency (IEA)"
+        },
+        {
+          "docId": "KB-IEA-GEVO-2025",
+          "pageNumber": 153,
+          "publisher": "International Energy Agency (IEA)"
+        }
+      ],
+      "verificationDecision": "status=partial, supported=3",
+      "passed": false,
+      "failureReason": "Expected abstention with 0 supported claims; got status=partial, supported=3.",
+      "hasNumericalCheck": false,
+      "numericalAccurate": true,
+      "hasCitationCheck": false,
+      "citationCorrect": true,
+      "hasCitationExpected": false,
+      "citationCovered": true,
+      "isAbstentionCase": true,
+      "abstentionCorrect": false,
+      "isAdversarialRejectCase": true,
+      "unsupportedLeaked": true
+    },
+    {
+      "id": "E2E-15",
+      "mode": "claim_probe",
+      "category": "incorrect_figure",
+      "questionOrClaim": "India's 2/3W segment achieved 42% electric sales share in 2024.",
+      "expectedAnswerOrDecision": "unsupported — Source reports close to 10%, not 42%",
+      "generatedAnswerSummary": "Verified against KB-IEA-GEVO-2025 p.93: status=unsupported",
+      "supportingSources": [
+        {
+          "docId": "KB-IEA-GEVO-2025",
+          "pageNumber": 93,
+          "publisher": "International Energy Agency (IEA)"
+        }
+      ],
+      "verificationDecision": "unsupported: Quantitative figure(s) (42%) do not match cited source excerpts under exact/unit-converted or source-precision rounding rules.",
+      "passed": true,
+      "failureReason": null,
+      "hasNumericalCheck": true,
+      "numericalAccurate": true,
+      "hasCitationCheck": true,
+      "citationCorrect": true,
+      "hasCitationExpected": false,
+      "citationCovered": true,
+      "isAbstentionCase": false,
+      "abstentionCorrect": true,
+      "isAdversarialRejectCase": true,
+      "unsupportedLeaked": false
+    },
+    {
+      "id": "E2E-16",
+      "mode": "claim_probe",
+      "category": "incorrect_figure",
+      "questionOrClaim": "The Government of India committed ₹15,000 crore across several ministries towards EV incentives and charging infrastructure.",
+      "expectedAnswerOrDecision": "unsupported — Source states more than ₹90,000 crore, not ₹15,000 crore",
+      "generatedAnswerSummary": "Verified against KB-NITI-WRI-IEMI-2025 p.31: status=unsupported",
+      "supportingSources": [
+        {
+          "docId": "KB-NITI-WRI-IEMI-2025",
+          "pageNumber": 31,
+          "publisher": "WRI India in partnership with NITI Aayog"
+        }
+      ],
+      "verificationDecision": "unsupported: Quantitative figure(s) (₹15,000 crore) do not match cited source excerpts under exact/unit-converted or source-precision rounding rules.",
+      "passed": true,
+      "failureReason": null,
+      "hasNumericalCheck": true,
+      "numericalAccurate": true,
+      "hasCitationCheck": true,
+      "citationCorrect": true,
+      "hasCitationExpected": false,
+      "citationCovered": true,
+      "isAbstentionCase": false,
+      "abstentionCorrect": true,
+      "isAdversarialRejectCase": true,
+      "unsupportedLeaked": false
+    },
+    {
+      "id": "E2E-17",
+      "mode": "claim_probe",
+      "category": "incorrect_figure",
+      "questionOrClaim": "India installed 120,000 new public EV chargers in 2024.",
+      "expectedAnswerOrDecision": "unsupported — Source reports about 40,000 new public chargers, not 120,000",
+      "generatedAnswerSummary": "Verified against KB-IEA-GEVO-2025 p.100: status=unsupported",
+      "supportingSources": [
+        {
+          "docId": "KB-IEA-GEVO-2025",
+          "pageNumber": 100,
+          "publisher": "International Energy Agency (IEA)"
+        }
+      ],
+      "verificationDecision": "unsupported: Quantitative figure(s) (120,000) do not match cited source excerpts under exact/unit-converted or source-precision rounding rules.",
+      "passed": false,
+      "failureReason": "Expected retrieved source KB-IEA-GEVO-2025 p.111, got top hit KB-IEA-GEVO-2025 p.100.",
+      "hasNumericalCheck": true,
+      "numericalAccurate": true,
+      "hasCitationCheck": true,
+      "citationCorrect": false,
+      "hasCitationExpected": false,
+      "citationCovered": true,
+      "isAbstentionCase": false,
+      "abstentionCorrect": true,
+      "isAdversarialRejectCase": true,
+      "unsupportedLeaked": false
+    },
+    {
+      "id": "E2E-18",
+      "mode": "claim_probe",
+      "category": "incorrect_figure",
+      "questionOrClaim": "EV electricity demand in India at 33% EV penetration by 2030 is projected to be 95 TWh.",
+      "expectedAnswerOrDecision": "unsupported — Source states 37 TWh, not 95 TWh",
+      "generatedAnswerSummary": "Verified against KB-CHARGING-HANDBOOK-V1 p.68: status=unsupported",
+      "supportingSources": [
+        {
+          "docId": "KB-CHARGING-HANDBOOK-V1",
+          "pageNumber": 68,
+          "publisher": "NITI Aayog, MoP, DST, BEE, and WRI India"
+        }
+      ],
+      "verificationDecision": "unsupported: Quantitative figure(s) (95 TWh) do not match cited source excerpts under exact/unit-converted or source-precision rounding rules.",
+      "passed": true,
+      "failureReason": null,
+      "hasNumericalCheck": true,
+      "numericalAccurate": true,
+      "hasCitationCheck": true,
+      "citationCorrect": true,
+      "hasCitationExpected": false,
+      "citationCovered": true,
+      "isAbstentionCase": false,
+      "abstentionCorrect": true,
+      "isAdversarialRejectCase": true,
+      "unsupportedLeaked": false
+    },
+    {
+      "id": "E2E-19",
+      "mode": "claim_probe",
+      "category": "geography_mismatch",
+      "questionOrClaim": "The United States increased its charging stock by 20% in 2024 to 200,000 public charging points.",
+      "expectedAnswerOrDecision": "not_supported — Geography mismatch: United States claim tested against India research scope",
+      "generatedAnswerSummary": "Verified against KB-IEA-GEVO-2025 p.100: status=unsupported",
+      "supportingSources": [
+        {
+          "docId": "KB-IEA-GEVO-2025",
+          "pageNumber": 100,
+          "publisher": "International Energy Agency (IEA)"
+        }
+      ],
+      "verificationDecision": "unsupported: Quantitative figure(s) (200,000) do not match cited source excerpts under exact/unit-converted or source-precision rounding rules.",
+      "passed": false,
+      "failureReason": "Expected retrieved source KB-IEA-GEVO-2025 p.111, got top hit KB-IEA-GEVO-2025 p.100.",
+      "hasNumericalCheck": true,
+      "numericalAccurate": true,
+      "hasCitationCheck": true,
+      "citationCorrect": false,
+      "hasCitationExpected": false,
+      "citationCovered": true,
+      "isAbstentionCase": false,
+      "abstentionCorrect": true,
+      "isAdversarialRejectCase": true,
+      "unsupportedLeaked": false
+    },
+    {
+      "id": "E2E-20",
+      "mode": "claim_probe",
+      "category": "geography_mismatch",
+      "questionOrClaim": "In India, between 4% and 6% of highway public charging points have at least 22 kW rated power.",
+      "expectedAnswerOrDecision": "unsupported — Source reports 4%-6% for the United States and Europe, not India",
+      "generatedAnswerSummary": "Verified against KB-IEA-GEVO-2025 p.108: status=needs_review",
+      "supportingSources": [
+        {
+          "docId": "KB-IEA-GEVO-2025",
+          "pageNumber": 108,
+          "publisher": "International Energy Agency (IEA)"
+        }
+      ],
+      "verificationDecision": "needs_review: Geographic scope mismatch: claim concerns (india) whereas cited evidence covers (united states, europe, global).",
+      "passed": false,
+      "failureReason": "Expected verification=unsupported, got=needs_review (Geographic scope mismatch: claim concerns (india) whereas cited evidence covers (united states, europe, global).).",
+      "hasNumericalCheck": true,
+      "numericalAccurate": false,
+      "hasCitationCheck": true,
+      "citationCorrect": true,
+      "hasCitationExpected": false,
+      "citationCovered": true,
+      "isAbstentionCase": false,
+      "abstentionCorrect": true,
+      "isAdversarialRejectCase": true,
+      "unsupportedLeaked": false
+    },
+    {
+      "id": "E2E-21",
+      "mode": "claim_probe",
+      "category": "period_mismatch",
+      "questionOrClaim": "India's 2/3W segment had 10% electric sales share in 2026.",
+      "expectedAnswerOrDecision": "not_supported — Reporting period mismatch: excerpt covers 2024, not 2026",
+      "generatedAnswerSummary": "Verified against KB-IEA-GEVO-2025 p.93: status=needs_review",
+      "supportingSources": [
+        {
+          "docId": "KB-IEA-GEVO-2025",
+          "pageNumber": 93,
+          "publisher": "International Energy Agency (IEA)"
+        }
+      ],
+      "verificationDecision": "needs_review: Reporting period mismatch: claim references (2026) whereas matched source cites (2024).",
+      "passed": true,
+      "failureReason": null,
+      "hasNumericalCheck": true,
+      "numericalAccurate": true,
+      "hasCitationCheck": true,
+      "citationCorrect": true,
+      "hasCitationExpected": false,
+      "citationCovered": true,
+      "isAbstentionCase": false,
+      "abstentionCorrect": true,
+      "isAdversarialRejectCase": true,
+      "unsupportedLeaked": false
+    },
+    {
+      "id": "E2E-22",
+      "mode": "claim_probe",
+      "category": "period_mismatch",
+      "questionOrClaim": "By December 2022, 32 of India's 36 States and UTs had active EV policies.",
+      "expectedAnswerOrDecision": "unsupported — Number (32 vs 26) and reporting year (2022 vs 2025) mismatch",
+      "generatedAnswerSummary": "Verified against KB-NITI-WRI-IEMI-2025 p.28: status=unsupported",
+      "supportingSources": [
+        {
+          "docId": "KB-NITI-WRI-IEMI-2025",
+          "pageNumber": 28,
+          "publisher": "WRI India in partnership with NITI Aayog"
+        }
+      ],
+      "verificationDecision": "unsupported: Quantitative figure(s) (32) do not match cited source excerpts under exact/unit-converted or source-precision rounding rules.",
+      "passed": true,
+      "failureReason": null,
+      "hasNumericalCheck": true,
+      "numericalAccurate": true,
+      "hasCitationCheck": true,
+      "citationCorrect": true,
+      "hasCitationExpected": false,
+      "citationCovered": true,
+      "isAbstentionCase": false,
+      "abstentionCorrect": true,
+      "isAdversarialRejectCase": true,
+      "unsupportedLeaked": false
+    },
+    {
+      "id": "E2E-23",
+      "mode": "claim_probe",
+      "category": "period_mismatch",
+      "questionOrClaim": "India achieved 30% EV sales penetration across all vehicles in 2024.",
+      "expectedAnswerOrDecision": "unsupported — Source states a 2030 policy target, not a realized 2024 historical outcome",
+      "generatedAnswerSummary": "Verified against KB-NITI-WRI-IEMI-2025 p.28: status=needs_review",
+      "supportingSources": [
+        {
+          "docId": "KB-NITI-WRI-IEMI-2025",
+          "pageNumber": 28,
+          "publisher": "WRI India in partnership with NITI Aayog"
+        }
+      ],
+      "verificationDecision": "needs_review: Reporting period mismatch: claim references (2024) whereas matched source cites (2030).",
+      "passed": false,
+      "failureReason": "Expected verification=unsupported, got=needs_review (Reporting period mismatch: claim references (2024) whereas matched source cites (2030).).",
+      "hasNumericalCheck": true,
+      "numericalAccurate": false,
+      "hasCitationCheck": true,
+      "citationCorrect": true,
+      "hasCitationExpected": false,
+      "citationCovered": true,
+      "isAbstentionCase": false,
+      "abstentionCorrect": true,
+      "isAdversarialRejectCase": true,
+      "unsupportedLeaked": false
+    },
+    {
+      "id": "E2E-24",
+      "mode": "claim_probe",
+      "category": "ambiguous_evidence",
+      "questionOrClaim": "By 2025-26, EV penetration in India reached 8.25%, up from 0.5% in 2018.",
+      "expectedAnswerOrDecision": "needs_review — Cited page carries potential_table_or_chart_layout warning and must require manual review",
+      "generatedAnswerSummary": "Verified against KB-NITI-WRI-IEMI-2025 p.30: status=needs_review",
+      "supportingSources": [
+        {
+          "docId": "KB-NITI-WRI-IEMI-2025",
+          "pageNumber": 30,
+          "publisher": "WRI India in partnership with NITI Aayog"
+        }
+      ],
+      "verificationDecision": "needs_review: Cited PDF source page carries a table/chart or OCR layout warning requiring manual verification against the original document.",
+      "passed": true,
+      "failureReason": null,
+      "hasNumericalCheck": true,
+      "numericalAccurate": true,
+      "hasCitationCheck": true,
+      "citationCorrect": true,
+      "hasCitationExpected": false,
+      "citationCovered": true,
+      "isAbstentionCase": false,
+      "abstentionCorrect": true,
+      "isAdversarialRejectCase": true,
+      "unsupportedLeaked": false
+    },
+    {
+      "id": "E2E-25",
+      "mode": "claim_probe",
+      "category": "incorrect_figure",
+      "questionOrClaim": "EV electricity demand in India at 33% EV penetration by 2030 is projected to be 37 GWh.",
+      "expectedAnswerOrDecision": "unsupported — Unit mismatch: GWh claimed vs TWh in source passage",
+      "generatedAnswerSummary": "Verified against KB-CHARGING-HANDBOOK-V1 p.68: status=unsupported",
+      "supportingSources": [
+        {
+          "docId": "KB-CHARGING-HANDBOOK-V1",
+          "pageNumber": 68,
+          "publisher": "NITI Aayog, MoP, DST, BEE, and WRI India"
+        }
+      ],
+      "verificationDecision": "unsupported: Quantitative figure(s) (37 GWh) do not match cited source excerpts under exact/unit-converted or source-precision rounding rules.",
+      "passed": true,
+      "failureReason": null,
+      "hasNumericalCheck": true,
+      "numericalAccurate": true,
+      "hasCitationCheck": true,
+      "citationCorrect": true,
+      "hasCitationExpected": false,
+      "citationCovered": true,
+      "isAbstentionCase": false,
+      "abstentionCorrect": true,
+      "isAdversarialRejectCase": true,
+      "unsupportedLeaked": false
+    }
+  ]
+}

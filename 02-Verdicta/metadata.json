@@ -1,0 +1,6 @@
+{
+  "name": "Verdicta",
+  "description": "AI-Powered Hospitality Review Intelligence for hotels and restaurants — from feedback to foresight.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,13 @@
+node_modules/
+build/
+dist/
+coverage/
+/data/
+knowledge_base/*.pdf
+knowledge_base/*.PDF
+*.zip
+rag-debug.txt
+.DS_Store
+*.log
+.env*
+!.env.example

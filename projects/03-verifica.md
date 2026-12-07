@@ -4,7 +4,7 @@
 
 > **Research smarter. Verify every claim.** — An evidence-first AI market research and deterministic fact-checking agent producing single-page A4 briefs over primary EV reports at `₹0` infrastructure cost.
 
-[← Back to Portfolio Overview](../README.md) · [Original GitHub Repository](https://github.com/Mahatibadhe05/Verifica-AI-Research-Fact-Checking-Agent) · [Evaluation Summary](../evaluation/EVALUATION_SUMMARY.md#03-verifica-research-brief-generator) · [Demo Index](../DEMOS.md#03-verifica-research-brief-generator)
+[← Back to Portfolio Overview](../README.md) · [Browse Source Code](../03-Verifica/) · [Original GitHub Repository](https://github.com/Mahatibadhe05/Verifica-AI-Research-Fact-Checking-Agent) · [Evaluation Summary](../evaluation/EVALUATION_SUMMARY.md#03-verifica-research-brief-generator) · [Demo Index](../DEMOS.md#03-verifica-research-brief-generator)
 
 ---
 
@@ -211,6 +211,7 @@ Baseline `16/25` failures highlighted that deterministic pipelines fail silently
 
 ## 21. Links & Evidence
 
+- **Portfolio Source Snapshot:** [`03-Verifica/`](../03-Verifica/) (`72` files from published commit `bd93f28b`, excluding `data/sources/*.pdf`, `data/verifica.db*`, `.env`, and unused 2.21 MB AI Studio PNG)
 - **Original GitHub Repository:** [Mahatibadhe05/Verifica-AI-Research-Fact-Checking-Agent](https://github.com/Mahatibadhe05/Verifica-AI-Research-Fact-Checking-Agent) *(Currently **private** on GitHub; local and remote in sync at `bd93f28`; raw PDFs and `verifica.db` excluded via `.gitignore`)*
 - **Evaluation Evidence:** [Cross-Project Evaluation Summary](../evaluation/EVALUATION_SUMMARY.md#03-verifica-research-brief-generator) · [E2E Baseline JSON](https://github.com/Mahatibadhe05/Verifica-AI-Research-Fact-Checking-Agent/blob/main/data/e2e_eval_baseline_results.json) · [E2E Refined JSON](https://github.com/Mahatibadhe05/Verifica-AI-Research-Fact-Checking-Agent/blob/main/data/e2e_eval_results.json) · [Retrieval Benchmark JSON](https://github.com/Mahatibadhe05/Verifica-AI-Research-Fact-Checking-Agent/blob/main/data/retrieval_eval_results.json)
 - **Demo Recording:** [Watch on Google Drive](https://drive.google.com/file/d/17jv9hODjjQu0tWAjEC0CdPXw9iBO39FA/view?usp=sharing) · [Portfolio Demo Index](../DEMOS.md#03-verifica-research-brief-generator)

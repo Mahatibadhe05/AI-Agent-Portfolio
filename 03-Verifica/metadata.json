@@ -1,0 +1,6 @@
+{
+  "name": "Verifica",
+  "description": "AI-powered market research brief generator with evidence-backed citations, claim fact-checking, and reproducible evaluations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

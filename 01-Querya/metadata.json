@@ -1,0 +1,6 @@
+{
+  "name": "Querya — AI Campus Assistant",
+  "description": "An AI-powered institutional knowledge assistant designed for K J Somaiya Institute of Technology (KJSIT) students, built with grounded document retrieval, verifiable source citations, and rigorous evaluation workflows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

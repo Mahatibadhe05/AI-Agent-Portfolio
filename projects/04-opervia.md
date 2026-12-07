@@ -4,7 +4,7 @@
 
 > **Deterministic ops audit & briefing.** — A fixed-order, tool-using Python workflow agent that validates hotel operations spreadsheets, flags exceptions deterministically, optionally prioritizes categories via strict Pydantic-validated Gemini output, and enforces SHA-256 content-bound human approval before report export.
 
-[← Back to Portfolio Overview](../README.md) · [Original GitHub Repository](https://github.com/Mahatibadhe05/Opervia-AI-Workflow-Automation-Agent) · [Evaluation Summary](../evaluation/EVALUATION_SUMMARY.md#04-opervia-hotel-operations-exception-and-briefing-agent) · [Demo Index](../DEMOS.md#04-opervia-hotel-operations-exception-and-briefing-agent)
+[← Back to Portfolio Overview](../README.md) · [Browse Source Code](../04-Opervia/) · [Original GitHub Repository](https://github.com/Mahatibadhe05/Opervia-AI-Workflow-Automation-Agent) · [Evaluation Summary](../evaluation/EVALUATION_SUMMARY.md#04-opervia-hotel-operations-exception-and-briefing-agent) · [Demo Index](../DEMOS.md#04-opervia-hotel-operations-exception-and-briefing-agent)
 
 ---
 
@@ -229,6 +229,7 @@ The primary real-world failure mode in tool-using spreadsheet workflows is **ups
 
 ## 21. Links & Evidence
 
+- **Portfolio Source Snapshot:** [`04-Opervia/`](../04-Opervia/) (`63` files from published commit `099c87d0`, preserving `LICENSING.md` and excluding `.env`, `.venv/`, and local rollback `.zip` archives)
 - **Original GitHub Repository:** [Mahatibadhe05/Opervia-AI-Workflow-Automation-Agent](https://github.com/Mahatibadhe05/Opervia-AI-Workflow-Automation-Agent) *(Public repo, redirected from `Opervia`; GitHub `main` at `099c87d` uses a clean squashed publication history without removed AI Studio raster binaries and includes the Demo Video link; local directory on `master` at `7ff322b` contains local rollback archives and an uncommitted `README.md` demo link.)*
 - **Evaluation Evidence:** [Cross-Project Evaluation Summary](../evaluation/EVALUATION_SUMMARY.md#04-opervia-hotel-operations-exception-and-briefing-agent) · [Verification Docs](https://github.com/Mahatibadhe05/Opervia-AI-Workflow-Automation-Agent/blob/main/docs/VERIFICATION.md) · [Evaluation Script](https://github.com/Mahatibadhe05/Opervia-AI-Workflow-Automation-Agent/blob/main/scripts/evaluate.py)
 - **Demo Recording:** [Watch on Google Drive](https://drive.google.com/file/d/1UWladihw0hfm7e5X81Pnttd5ym1EZ2cn/view?usp=sharing) · [Portfolio Demo Index](../DEMOS.md#04-opervia-hotel-operations-exception-and-briefing-agent)

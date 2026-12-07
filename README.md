@@ -23,6 +23,7 @@ Across four distinct real-world domains—campus policy Q&A, hospitality review 
 
 - [Portfolio at a Glance](#portfolio-at-a-glance)
 - [Featured Projects](#featured-projects) (`01 Querya` · `02 Verdicta` · `03 Verifica` · `04 Opervia`)
+- [Self-Contained Source Snapshots](#self-contained-source-snapshots)
 - [Engineering Capabilities](#engineering-capabilities)
 - [Evaluation and Evidence Summary](#evaluation-and-evidence-summary)
 - [Responsible AI Safeguards](#responsible-ai-safeguards)
@@ -60,7 +61,7 @@ Across four distinct real-world domains—campus policy Q&A, hospitality review 
 - **Verified Evaluation Highlight:** **`29 / 30` (`96.7%`)** on the unmodified historical 30-case benchmark (`0` hallucinated claims; `9/9` refusal & out-of-scope pass) + **`36 / 36`** offline tests passing locally (`30` portable + `6` local-corpus) + 3 controlled live diagnostic regression runs.
 - **Key Limitation / Learning:** `TC-006` failed strict keyword grading (`"outstanding"` absent), and Run #3 exposed heading carryover (`1.3.2 ESE`) causing PG grading page `p.5` to drop outside top-10 on broad grading queries.
 
-> **Links:** [Case Study](projects/01-querya.md) · [Original Repo *(private)*](https://github.com/Mahatibadhe05/Querya) · [Evaluation Evidence](evaluation/EVALUATION_SUMMARY.md#01-querya-campus-faq-agent) · [Demo Video (`2m 35s`)](https://drive.google.com/file/d/1jtmEHwLrYaz_5vsG6aP9dfcE7GJ9f7L4/view?usp=sharing)
+> **Links:** [Browse Source Code](01-Querya/) · [Detailed Case Study](projects/01-querya.md) · [Evaluation Evidence](evaluation/EVALUATION_SUMMARY.md#01-querya-campus-faq-agent) · [Demo Video (`2m 35s`)](https://drive.google.com/file/d/1jtmEHwLrYaz_5vsG6aP9dfcE7GJ9f7L4/view?usp=sharing) · [Original Repo *(private)*](https://github.com/Mahatibadhe05/Querya)
 
 ---
 
@@ -81,7 +82,7 @@ Across four distinct real-world domains—campus policy Q&A, hospitality review 
 - **Verified Evaluation Highlight:** **`88.0%` (`22 / 25`)** sentiment accuracy and **`84.5%`** Theme Macro F1 (`93.3%` avg case F1, `100%` guardrail pass) on 25 blind-locked retrospective Gemini reviews, plus **`87.5%` (`21 / 24`)** on a separate synthetic rule benchmark and **`22 / 22`** automated unit tests.
 - **Key Limitation / Learning:** Batch 10 (`10/100` reviews) and final Gemini synthesis hit `503`/rate limits (resolved transparently via `Local Rules` fallback), and `9` live discrepancy cases (`R022`, `R065`, `R085`) highlighted missed implicit pricing cues and brief 3-star complaints.
 
-> **Links:** [Case Study](projects/02-verdicta.md) · [Original Repo *(private)*](https://github.com/Mahatibadhe05/Verdicta) · [Evaluation Evidence](evaluation/EVALUATION_SUMMARY.md#02-verdicta-review-summariser) · [Demo Video (~`2m 20s`)](https://drive.google.com/file/d/1DdZiIpvXtEzfEskb5gZf1WNCjcmcLoGs/view?usp=sharing)
+> **Links:** [Browse Source Code](02-Verdicta/) · [Detailed Case Study](projects/02-verdicta.md) · [Evaluation Evidence](evaluation/EVALUATION_SUMMARY.md#02-verdicta-review-summariser) · [Demo Video (~`2m 20s`)](https://drive.google.com/file/d/1DdZiIpvXtEzfEskb5gZf1WNCjcmcLoGs/view?usp=sharing) · [Original Repo *(private)*](https://github.com/Mahatibadhe05/Verdicta)
 
 ---
 
@@ -102,7 +103,7 @@ Across four distinct real-world domains—campus policy Q&A, hospitality review 
 - **Verified Evaluation Highlight:** **`25 / 25`** synthetic fixtures (`0%` unsupported leakage) · **`16 / 17` (`94.1%`)** Hit@3 retrieval (`74/74` page validity, `RET-17` fail) · **`16 / 25` -> `25 / 25`** real-doc E2E after tuning · **`32 / 32`** unit tests · Bounded live Gemini (`4/6` calls, `₹0`, `3/5` rule-supported, `1` ungrounded synthesis figure withheld).
 - **Key Limitation / Learning:** `RET-17` still fails target page rankings without overfitting; `45` scanned pages lack OCR; and while `Unsupported` claims are withheld and `Needs Review` is flagged in a banner, PDF/Markdown export buttons do not yet require an explicit human confirmation lock.
 
-> **Links:** [Case Study](projects/03-verifica.md) · [Original Repo *(private)*](https://github.com/Mahatibadhe05/Verifica-AI-Research-Fact-Checking-Agent) · [Evaluation Evidence](evaluation/EVALUATION_SUMMARY.md#03-verifica-research-brief-generator) · [Demo Video](https://drive.google.com/file/d/17jv9hODjjQu0tWAjEC0CdPXw9iBO39FA/view?usp=sharing)
+> **Links:** [Browse Source Code](03-Verifica/) · [Detailed Case Study](projects/03-verifica.md) · [Evaluation Evidence](evaluation/EVALUATION_SUMMARY.md#03-verifica-research-brief-generator) · [Demo Video](https://drive.google.com/file/d/17jv9hODjjQu0tWAjEC0CdPXw9iBO39FA/view?usp=sharing) · [Original Repo *(private)*](https://github.com/Mahatibadhe05/Verifica-AI-Research-Fact-Checking-Agent)
 
 ---
 
@@ -123,7 +124,22 @@ Across four distinct real-world domains—campus policy Q&A, hospitality review 
 - **Verified Evaluation Highlight:** **`1.000`** Precision/Recall/F1 across both **`100`** baseline rows (`56` row TP, `67` label TP) and **`32`** independent edge cases (`22` row TP, `23` label TP) · **`6 / 6`** pipeline/approval checks · **`49 / 49`** pytest tests (Gemini mocked) · Controlled live `gemini-2.5-flash` (`404` -> `Fallback`) and `gemini-3.8-flash` (`200 OK` -> `Gemini-assisted`) runs.
 - **Key Limitation / Learning:** Evaluation uses synthetic fixtures (`20` repeated templates + `32` edge cases); `RUN_STORE` is session-scoped in RAM (up to `32` runs); and isolating Gemini strictly to aggregate category ordering prevented any metric corruption during the live `404` model failure.
 
-> **Links:** [Case Study](projects/04-opervia.md) · [Original Repo *(public)*](https://github.com/Mahatibadhe05/Opervia-AI-Workflow-Automation-Agent) · [Evaluation Evidence](evaluation/EVALUATION_SUMMARY.md#04-opervia-hotel-operations-exception-and-briefing-agent) · [Demo Video](https://drive.google.com/file/d/1UWladihw0hfm7e5X81Pnttd5ym1EZ2cn/view?usp=sharing)
+> **Links:** [Browse Source Code](04-Opervia/) · [Detailed Case Study](projects/04-opervia.md) · [Evaluation Evidence](evaluation/EVALUATION_SUMMARY.md#04-opervia-hotel-operations-exception-and-briefing-agent) · [Demo Video](https://drive.google.com/file/d/1UWladihw0hfm7e5X81Pnttd5ym1EZ2cn/view?usp=sharing) · [Original Repo *(public)*](https://github.com/Mahatibadhe05/Opervia-AI-Workflow-Automation-Agent)
+
+---
+
+## Self-Contained Source Snapshots
+
+To ensure evaluators can inspect all frontend/backend code, configurations, automated tests, and public evaluation artifacts directly inside this portfolio (even while `Querya`, `Verdicta`, and `Verifica` remain private repositories), publication-safe snapshots of each published GitHub revision are included at the top level:
+
+| Portfolio Folder | Source Repository & Visibility | Authoritative Commit | Files | Excluded Materials & Reproducibility Notes |
+| :--- | :--- | :--- | :---: | :--- |
+| [`01-Querya/`](01-Querya/) | [Querya](https://github.com/Mahatibadhe05/Querya) *(private)* | `c21ca5df` | `85` | Excludes `.env`, `node_modules/`, `dist/`, `knowledge_base/*.pdf` (8 institutional PDFs), `data/` JSON/vector stores, `demo/querya-demo.mp4` (deleted in `c21ca5d`), and 2 unused `public/assets/aistudio/*.png` files (`>1.3 MB`). Portable tests (`30`) run offline; full RAG ingestion/chat requires placing the 8 PDFs and setting `GEMINI_API_KEY`. |
+| [`02-Verdicta/`](02-Verdicta/) | [Verdicta](https://github.com/Mahatibadhe05/Verdicta) *(private)* | `11cc0e72` | `55` | Excludes `.env`, `node_modules/`, `dist/`, raw Kaggle Zomato CSVs, and 1 unused `public/assets/aistudio/*.png` file (`1.56 MB`). Automated tests (`22/22`) and `src/data/demoReviews.ts` synthetic demo run offline; live Gemini calls require `GEMINI_API_KEY`. |
+| [`03-Verifica/`](03-Verifica/) | [Verifica](https://github.com/Mahatibadhe05/Verifica-AI-Research-Fact-Checking-Agent) *(private)* | `bd93f28b` | `72` | Excludes `.env`, `node_modules/`, `dist/`, `data/sources/*.pdf` (5 public EV PDFs linked in `03-Verifica/README.md`), `data/verifica.db*`, and 1 unused `public/assets/aistudio/*.png` file (`2.21 MB`). Unit tests (`32/32`) and 25 synthetic fixtures run offline; local KB ingestion/retrieval benchmarks require downloading the 5 PDFs. |
+| [`04-Opervia/`](04-Opervia/) | [Opervia](https://github.com/Mahatibadhe05/Opervia-AI-Workflow-Automation-Agent) *(public)* | `099c87d0` | `63` | Exact publication-safe snapshot of `099c87d0`; excludes `.env`, `.venv/`, `node_modules/`, `dist/`, and local rollback `.zip` archives. All `49` pytest tests, synthetic `100`-row/`32`-row evaluations, and `Deterministic` mode run offline; optional Gemini prioritization requires `GEMINI_API_KEY`. |
+
+*All original project licensing and attribution notices (including [Opervia `LICENSING.md`](04-Opervia/LICENSING.md) and `metadata.json` / `package.json` dependency manifests) are preserved without adding an unauthorized repository-wide license.*
 
 ---
 

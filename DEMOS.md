@@ -28,6 +28,7 @@ Every project in this portfolio includes a plain-English video walkthrough demon
 | **Status** | **Available** (`2m 35s` walkthrough) |
 | **Demo Link** | [Watch Querya Walkthrough on Google Drive](https://drive.google.com/file/d/1jtmEHwLrYaz_5vsG6aP9dfcE7GJ9f7L4/view?usp=sharing) |
 | **Source Repository** | [Mahatibadhe05/Querya](https://github.com/Mahatibadhe05/Querya) *(private repo on GitHub; note: `demo/querya-demo.mp4` was removed from GitHub in commit `c21ca5d` in favor of Drive streaming)* |
+| **Source Snapshot** | [`01-Querya/`](01-Querya/) (`c21ca5df`) |
 | **Case Study** | [projects/01-querya.md](projects/01-querya.md) |
 
 ![Querya Grounded Answer](assets/querya/screenshots/chat-grounded-answer.png)
@@ -49,6 +50,7 @@ Every project in this portfolio includes a plain-English video walkthrough demon
 | **Status** | **Available** (~`2m 20s` narrated walkthrough) |
 | **Demo Link** | [Watch Verdicta Walkthrough on Google Drive](https://drive.google.com/file/d/1DdZiIpvXtEzfEskb5gZf1WNCjcmcLoGs/view?usp=sharing) |
 | **Source Repository** | [Mahatibadhe05/Verdicta](https://github.com/Mahatibadhe05/Verdicta) *(private repo on GitHub)* |
+| **Source Snapshot** | [`02-Verdicta/`](02-Verdicta/) (`11cc0e72`) |
 | **Case Study** | [projects/02-verdicta.md](projects/02-verdicta.md) |
 
 ![Verdicta Dashboard](assets/verdicta/screenshots/01-dashboard.png)
@@ -70,6 +72,7 @@ Every project in this portfolio includes a plain-English video walkthrough demon
 | **Status** | **Available** |
 | **Demo Link** | [Watch Verifica Walkthrough on Google Drive](https://drive.google.com/file/d/17jv9hODjjQu0tWAjEC0CdPXw9iBO39FA/view?usp=sharing) |
 | **Source Repository** | [Mahatibadhe05/Verifica-AI-Research-Fact-Checking-Agent](https://github.com/Mahatibadhe05/Verifica-AI-Research-Fact-Checking-Agent) *(private repo on GitHub)* |
+| **Source Snapshot** | [`03-Verifica/`](03-Verifica/) (`bd93f28b`) |
 | **Case Study** | [projects/03-verifica.md](projects/03-verifica.md) |
 
 ![Verifica Offline Brief](assets/verifica/screenshots/offline-research-brief.jpg)
@@ -91,6 +94,7 @@ Every project in this portfolio includes a plain-English video walkthrough demon
 | **Status** | **Available** |
 | **Demo Link** | [Watch Opervia Walkthrough on Google Drive](https://drive.google.com/file/d/1UWladihw0hfm7e5X81Pnttd5ym1EZ2cn/view?usp=sharing) |
 | **Source Repository** | [Mahatibadhe05/Opervia-AI-Workflow-Automation-Agent](https://github.com/Mahatibadhe05/Opervia-AI-Workflow-Automation-Agent) *(public repo; redirected from `Opervia`)* |
+| **Source Snapshot** | [`04-Opervia/`](04-Opervia/) (`099c87d0`) |
 | **Case Study** | [projects/04-opervia.md](projects/04-opervia.md) |
 
 ![Opervia Overview](assets/opervia/screenshots/01_overview.png)

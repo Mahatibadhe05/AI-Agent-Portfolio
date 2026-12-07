@@ -4,7 +4,7 @@
 
 > **From feedback to foresight.** — An AI-powered hospitality review intelligence and response-drafting system featuring pre-transmission PII redaction, batched Gemini analysis, response guardrails, and a mandatory human approval queue.
 
-[← Back to Portfolio Overview](../README.md) · [Original GitHub Repository](https://github.com/Mahatibadhe05/Verdicta) · [Evaluation Summary](../evaluation/EVALUATION_SUMMARY.md#02-verdicta-review-summariser) · [Demo Index](../DEMOS.md#02-verdicta-review-summariser)
+[← Back to Portfolio Overview](../README.md) · [Browse Source Code](../02-Verdicta/) · [Original GitHub Repository](https://github.com/Mahatibadhe05/Verdicta) · [Evaluation Summary](../evaluation/EVALUATION_SUMMARY.md#02-verdicta-review-summariser) · [Demo Index](../DEMOS.md#02-verdicta-review-summariser)
 
 ---
 
@@ -212,6 +212,7 @@ Live failures clustered around two linguistic boundaries: (1) **implicit theme c
 
 ## 21. Links & Evidence
 
+- **Portfolio Source Snapshot:** [`02-Verdicta/`](../02-Verdicta/) (`55` files from published commit `11cc0e72`, excluding `.env`, raw Kaggle CSVs, and unused 1.56 MB AI Studio PNG)
 - **Original GitHub Repository:** [Mahatibadhe05/Verdicta](https://github.com/Mahatibadhe05/Verdicta) *(Currently **private** on GitHub; local and remote in sync at `11cc0e7`)*
 - **Evaluation Evidence:** [Cross-Project Evaluation Summary](../evaluation/EVALUATION_SUMMARY.md#02-verdicta-review-summariser) · [Original Project Report](https://github.com/Mahatibadhe05/Verdicta/blob/main/PROJECT_REPORT.md) · [Evaluation Source](https://github.com/Mahatibadhe05/Verdicta/blob/main/src/utils/evaluation.ts)
 - **Demo Recording:** [Watch on Google Drive (~`2m 20s`)](https://drive.google.com/file/d/1DdZiIpvXtEzfEskb5gZf1WNCjcmcLoGs/view?usp=sharing) · [Portfolio Demo Index](../DEMOS.md#02-verdicta-review-summariser)

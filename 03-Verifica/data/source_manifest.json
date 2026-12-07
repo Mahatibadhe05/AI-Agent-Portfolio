@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-05T06:56:53.376Z",
+  "note": "Sanitized metadata manifest of local research PDFs. Original PDFs and extracted full-text passages are excluded from version control.",
+  "documents": [
+    {
+      "docId": "KB-NITI-EV-200B-2025",
+      "filename": "Electric-Vehicles-WEB-LOW-Report.pdf",
+      "sha256": "73a8ca67a9a4f17ba05932494a416ad8ed12d5854d4ee151f19c1f9962b70ebc",
+      "title": "Electric Vehicles in India: Unlocking a $200 Billion Opportunity",
+      "publisher": "NITI Aayog",
+      "publicationYear": 2025,
+      "reportEditionYear": 2025,
+      "publicationDate": "August 2025 (2025 Edition)",
+      "officialUrl": "https://www.niti.gov.in/sites/default/files/2025-08/Electric_vehicles1.pdf",
+      "pageCount": 64,
+      "usablePages": 51,
+      "emptyPages": 13,
+      "chunkCount": 148,
+      "extractionStatus": "partial",
+      "warnings": [
+        "13 page(s) had no extractable text or were scanned/empty.",
+        "2 page(s) showed OCR or custom-glyph encoding artifacts.",
+        "7 page(s) contain potential table/chart layouts where row-column alignment cannot be guaranteed."
+      ],
+      "indexedAt": "2026-12-05T06:56:24.250Z"
+    },
+    {
+      "docId": "KB-IEA-GEVO-2025",
+      "filename": "GlobalEVOutlook2025.pdf",
+      "sha256": "7522f23a3844c6a51190d6a6b70dd348ff1cc8061b1f5d8be2eecb25d6c20ce6",
+      "title": "Global EV Outlook 2025: Expanding sales in diverse markets",
+      "publisher": "International Energy Agency (IEA)",
+      "publicationYear": 2025,
+      "reportEditionYear": 2025,
+      "publicationDate": "May 2025 (Revised July 2025; 2025 Edition)",
+      "officialUrl": "https://www.iea.org/reports/global-ev-outlook-2025",
+      "pageCount": 173,
+      "usablePages": 172,
+      "emptyPages": 1,
+      "chunkCount": 581,
+      "extractionStatus": "partial",
+      "warnings": [
+        "1 page(s) had no extractable text or were scanned/empty.",
+        "2 page(s) showed OCR or custom-glyph encoding artifacts.",
+        "13 page(s) contain potential table/chart layouts where row-column alignment cannot be guaranteed."
+      ],
+      "indexedAt": "2026-12-05T06:56:33.275Z"
+    },
+    {
+      "docId": "KB-CHARGING-HANDBOOK-V1",
+      "filename": "HandbookforEVChargingInfrastructureImplementation081221.pdf",
+      "sha256": "cbaedf89d7b1120da80bff2f60dbc37da08b09a4da57de5aa3e0aff28617ce40",
+      "title": "Handbook of Electric Vehicle Charging Infrastructure Implementation (Version 1)",
+      "publisher": "NITI Aayog, MoP, DST, BEE, and WRI India",
+      "publicationYear": null,
+      "reportEditionYear": null,
+      "publicationDate": "unknown",
+      "officialUrl": "https://www.niti.gov.in/sites/default/files/2023-02/EV_Handbook_Final_14Oct.pdf",
+      "pageCount": 92,
+      "usablePages": 89,
+      "emptyPages": 3,
+      "chunkCount": 203,
+      "extractionStatus": "partial",
+      "warnings": [
+        "3 page(s) had no extractable text or were scanned/empty.",
+        "9 page(s) contain potential table/chart layouts where row-column alignment cannot be guaranteed."
+      ],
+      "overlapNote": "No publication date is printed inside the document body (marked unknown); hosted PDF uploaded February 2023 (PDF creation metadata October 2021).",
+      "indexedAt": "2026-12-05T06:56:42.013Z"
+    },
+    {
+      "docId": "KB-NITI-IEMI-2024",
+      "filename": "India-Electric-Mobility-Index-2024-Report.pdf",
+      "sha256": "d49cd9d7a5601a4afbc4edf64afb05b7b7f8302ccd80421db50035c15e3f8b71",
+      "title": "India Electric Mobility Index 2024: Tracking Electric Mobility Trends in Indian States",
+      "publisher": "NITI Aayog",
+      "publicationYear": 2025,
+      "reportEditionYear": 2024,
+      "publicationDate": "4 August 2025 (2024 Edition)",
+      "officialUrl": "https://niti.gov.in/sites/default/files/2025-08/India-Electric-Mobility-Index-2024-Report.pdf",
+      "pageCount": 172,
+      "usablePages": 157,
+      "emptyPages": 15,
+      "chunkCount": 300,
+      "extractionStatus": "partial",
+      "warnings": [
+        "15 page(s) had no extractable text or were scanned/empty.",
+        "6 page(s) showed OCR or custom-glyph encoding artifacts.",
+        "15 page(s) contain potential table/chart layouts where row-column alignment cannot be guaranteed."
+      ],
+      "overlapNote": "Report Edition: 2024; official NITI Aayog launch date: 4 August 2025. Interactive portal: https://iemi.niti.gov.in/. Shares framework/state-ranking structure with IEMI 2025.",
+      "indexedAt": "2026-12-05T06:56:45.903Z"
+    },
+    {
+      "docId": "KB-NITI-WRI-IEMI-2025",
+      "filename": "India-Electric-Mobility-Index-IEMI-2025.pdf",
+      "sha256": "223b6604b08d57295d2247991f4b90af9e9f7c5c344dbbdc86712d720c582050",
+      "title": "India Electric Mobility Index 2025: Tracking Electric Mobility Trends in Indian States",
+      "publisher": "WRI India in partnership with NITI Aayog",
+      "publicationYear": 2026,
+      "reportEditionYear": 2025,
+      "publicationDate": "September 2026 (2025 Edition; exact day unknown)",
+      "officialUrl": "https://www.niti.gov.in/sites/default/files/2026-09/India-Electric-Mobility-Index-IEMI-2025.pdf",
+      "pageCount": 170,
+      "usablePages": 157,
+      "emptyPages": 13,
+      "chunkCount": 305,
+      "extractionStatus": "partial",
+      "warnings": [
+        "13 page(s) had no extractable text or were scanned/empty.",
+        "4 page(s) showed OCR or custom-glyph encoding artifacts.",
+        "11 page(s) contain potential table/chart layouts where row-column alignment cannot be guaranteed."
+      ],
+      "overlapNote": "Report Edition: 2025; hosted PDF published September 2026 (2026-09 archive; exact day unknown). Interactive portal: https://iemi.niti.gov.in/. Succeeds IEMI 2024.",
+      "indexedAt": "2026-12-05T06:56:49.221Z"
+    }
+  ]
+}
